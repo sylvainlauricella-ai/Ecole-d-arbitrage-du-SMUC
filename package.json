@@ -1,0 +1,1 @@
+{"type":"module","private":true,"name":"ecole-arbitrage","scripts":{"test":"node outils/verifier.mjs"}}

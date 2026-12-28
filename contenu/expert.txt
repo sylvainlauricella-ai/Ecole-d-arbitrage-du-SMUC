@@ -1,0 +1,1286 @@
+## 1|L'aire de jeu|Règle 1
+> Contrôler la conformité du terrain et savoir quoi signaler.
+- Aire de jeu de 40 × 20 m. Zone de sécurité d'au moins 1 m le long des touches et 2 m derrière les lignes de sortie de but.
+- But de 3 × 2 m (intérieur), montants et traverse de 8 × 8 cm, solidement fixé au sol ou au mur, ou équipé d'un dispositif anti-renversement.
+- Lignes de 5 cm, sauf la ligne de but entre les montants : 8 cm. Toute ligne appartient à la surface qu'elle délimite.
+| Repère | Dimension
+| Ligne de surface de but | 6 m
+| Ligne de jet franc (discontinue) | 9 m
+| Ligne des 7 m | 1 m de long
+| Ligne de limitation du gardien | À 4 m, 15 cm de long
+| Zone d'engagement | Cercle de 4 m de diamètre
+| Ligne de changement | De la ligne médiane jusqu'à 4,50 m
+| Zone de managérat | De 3,50 m de la ligne médiane à 8 m de la ligne de sortie de but
+@ e_terrain|7.4|L'aire de jeu avec zone d'engagement (figure 1b du livret, cotes en cm).
+### La zone d'engagement en France
+- Elle est obligatoire pour le secteur professionnel et les championnats nationaux. En territorial, elle s'applique sauf règlement particulier.
+- Un cercle de basket centré est toléré en championnat national, hors secteur professionnel et N1M Fédérale Poule 1.
+- Absente ou de diamètre inférieur à 4 m : les arbitres le signalent sur la FDME.
+- En territorial et en jeunes, la zone de managérat se limite à la longueur des bancs.
+= À l'arrivée, aucun cercle n'est tracé (championnat national). || Faire tracer la zone avec un moyen sans danger. Si elle manque, le signaler sur la FDME.
+= À la mi-temps, un club veut modifier un élément du terrain de son côté. || Refus : aucune modification ne doit avantager une équipe pendant le match.
+? Quelle est la largeur de la ligne de but entre les montants ?
+a) 5 cm
+b) 8 cm
+c) 10 cm
+* b | Règle 1.3 : même largeur que les montants. Les autres lignes font 5 cm.
+? Où se termine la ligne de changement ?
+a) À 3,50 m de la ligne médiane
+b) À 4,50 m de la ligne médiane
+c) À la fin du banc
+* b | Règle 1.10. Les 3,50 m correspondent au début de la zone de managérat.
+? La zone d'engagement manque en championnat national. Que doit faire le binôme ?
+a) Refuser de jouer
+b) La faire tracer, et signaler toute absence sur la FDME
+c) Rien
+* b | Règle 1.9, remarque.
+? À quelle distance de la ligne de but se trouve la ligne de limitation du gardien ?
+a) 3 mètres
+b) 4 mètres
+c) 6 mètres
+* b | Elle mesure 15 cm de long (règle 1.7).
+
+## 2|Temps de jeu, signal de fin et arrêt du temps de jeu|Règle 2
+> Maîtriser le chronométrage et la gestion de la dernière action.
+| Catégorie | Durée | Pause
+| 16 ans et plus | 2 × 30 min | 10 min en territorial, 15 min en championnat national
+| 12 à 16 ans | 2 × 25 min | 10 min
+| 8 à 12 ans | 2 × 20 min | 10 min
+- **Prolongation** : après 5 min de pause, 2 × 5 min avec 1 min de pause. Une seconde prolongation identique est possible.
+- **Tirs de 7 m** : 5 tireurs par équipe, en alternance. L'équipe qui commence change à chaque nouvelle série. À partir de la 2e série, le vainqueur est connu dès qu'il y a un écart après le même nombre de tirs. Un joueur encore exclu ou disqualifié à la fin du match ne participe pas.
+### Le signal de fin
+- Une faute commise avant ou en même temps que le signal est pénalisée. Le jet franc ou le 7 m est exécuté après le signal.
+- Si le signal retentit pendant l'exécution d'un jet franc ou d'un 7 m, le jet est refait. Le match s'arrête après son résultat immédiat.
+- Une irrégularité pendant ce dernier jet ne peut pas donner un jet franc à l'adversaire (2.6).
+| Erreur de chronométrage | Conséquence
+| Signal donné trop tôt | On garde les joueurs et on joue le temps restant
+| 1re mi-temps trop longue | La 2e est réduite d'autant
+| 2e mi-temps trop longue | On ne peut plus rien changer
+### L'arrêt du temps de jeu
+Il est obligatoire pour : exclusion ou disqualification, TME, coup de sifflet de la table ou du délégué, consultation des arbitres (17.6 et 17.7). Une faute commise pendant l'arrêt a les mêmes conséquences que pendant le jeu.
+= But marqué une seconde après le coup de sifflet de la table. || But annulé. Reprise selon la situation au moment du coup de sifflet. Une sanction prononcée entre-temps reste valable.
+= La 1re mi-temps s'est terminée 40 secondes trop tôt et les équipes sont encore sur le terrain. || On reprend pour 40 secondes. L'équipe qui avait le ballon le garde.
+= Un défenseur gêne le jet franc joué après le signal. || Sanction personnelle et jet refait.
+? Le signal retentit alors que le ballon d'un jet franc est en l'air et entre. Quelle décision ?
+a) But
+b) Pas but, fin du match
+c) Le jet est refait
+* c | Règle 2.4, 2e paragraphe.
+? La 2e mi-temps a duré 20 secondes de trop. Que faire ?
+a) Annuler les buts marqués dans ces 20 secondes
+b) Rien
+c) Rejouer
+* b | Règle 2.7 : les arbitres ne peuvent plus rien changer.
+? L'équipe A a commencé la 1re série de 7 m. Égalité. Qui commence la 2e ?
+a) L'équipe A
+b) L'équipe B
+c) Nouveau tirage au sort
+* b | L'ordre s'inverse à chaque série.
+? Après le signal, le lanceur du dernier jet franc commet une irrégularité. Jet franc pour l'adversaire ?
+a) Oui
+b) Non
+* b | Règle 2.6. Le but éventuel n'est pas valable.
+? Quand le match reprend-il après un arrêt du temps ?
+a) Toujours au coup de sifflet
+b) Dès que le chronomètre repart
+c) Sans coup de sifflet sur un jet franc
+* a | Règles 2.9 et 15.5b.
+
+## 3|Le ballon|Règle 3
+> Contrôler les ballons et gérer le ballon de réserve.
+- Le ballon est sphérique, en cuir ou en matière synthétique, ni brillant ni glissant.
+| Taille | Catégories | Avec résine | Sans résine
+| IHF 3 | Masculins 16 ans et plus | 58-60 cm ; 425-475 g | 55,5-57,5 cm ; 400-425 g
+| IHF 2 | Féminines 14 ans et plus ; masculins 12-16 ans | 54-56 cm ; 325-375 g | 51,5-53,5 cm ; 300-325 g
+| IHF 1 | Féminines 8-14 ans ; masculins 8-12 ans | 50-52 cm ; 290-330 g | 49-51 cm ; 290-315 g
+- Deux ballons au moins par match. Le ballon de réserve est disponible à la table.
+- **Seuls les arbitres** décident de l'utiliser. Ils le font vite, pour éviter un arrêt du temps.
+= Le ballon part dans les tribunes. || Mettre le ballon de réserve en jeu rapidement plutôt qu'arrêter le temps.
+= Un joueur prend lui-même le ballon de réserve et joue. || Il n'en a pas le droit : la décision revient aux arbitres.
+= Les deux ballons présentés sont usés et glissants. || Les refuser et demander des ballons conformes avant le match.
+? Quelle taille pour des féminines de 15 ans ?
+a) IHF 1
+b) IHF 2
+c) IHF 3
+* b | Taille 2 à partir de 14 ans.
+? Qui décide d'utiliser le ballon de réserve ?
+a) Le chronométreur
+b) Le responsable d'équipe
+c) Les arbitres
+* c | Règle 3.4.
+? Combien de ballons faut-il au minimum ?
+a) 1
+b) 2
+c) 3
+* b | Règle 3.3.
+? Un ballon sans résine de taille 3 est-il plus grand ou plus petit que le modèle avec résine ?
+a) Plus petit
+b) Plus grand
+c) De même taille
+* a | 55,5 à 57,5 cm contre 58 à 60 cm. Il est aussi plus léger.
+
+## 4|L'équipe, les changements, l'équipement et les blessures|Règle 4 ; directives sur les règles 4.1 à 4.11
+> Contrôler les effectifs et sanctionner correctement les entrées irrégulières.
+### L'équipe
+- L'IHF autorise 16 joueurs et 5 officiels. En France, sauf règlement particulier : 14 joueurs en championnat national, 12 en national jeunes et en territorial, avec 4 officiels.
+- Un joueur peut participer s'il est présent au coup d'envoi et inscrit sur la feuille. S'il arrive après, il passe par la table.
+- Seul l'officiel responsable s'adresse à la table et, éventuellement, aux arbitres.
+### Les entrées irrégulières
+| Situation | Définition | Décision
+| Changement irrégulier | Les deux joueurs ont au moins un pied sur le terrain en même temps | 2 min au fautif, jet franc
+| Joueur supplémentaire | Il a les deux pieds sur le terrain et aucun coéquipier ne sort | 2 min au fautif, jet franc
+| Joueur exclu qui rentre trop tôt | Il entre pendant ses 2 minutes | Nouvelle exclusion, et un autre joueur sort pour le reste de la première
+| Fautif impossible à identifier | Personne ne sait qui était en trop | Le responsable désigne un joueur présent sur le terrain ; à défaut, le délégué ou les arbitres le désignent
+@ d_changement|17|Trois situations à la ligne de changement.
+- Si l'interruption fait échouer une OMB : jet de 7 m. Si un joueur supplémentaire détruit lui-même l'OMB : 7 m et disqualification avec rapport (8.10b).
+- Mauvais numéro ou mauvaise couleur : arrêt du temps et correction. **Le ballon ne change pas d'équipe.**
+### L'équipement
+- Interdits : casques, masques même partiels, gants, y compris pour le gardien, objets rigides non couverts.
+- Résine : autorisée sur les doigts et les chaussures, interdite sur le dos de la main et les poignets.
+- Équipement irrégulier constaté après le coup d'envoi : sanction progressive contre le **responsable d'équipe**. Le joueur sort jusqu'à correction.
+~ L'édition de décembre 2026 comprend le règlement des équipements. Le sous-maillot a la couleur dominante du maillot. Le sous-short a celle du short, ou il est noir. Les manchons de mollet ont la couleur des chaussettes. Les couvre-chefs religieux des joueurs sont autorisés sous conditions. Les arbitres, soumis au principe de neutralité, ne portent aucun signe religieux.
+### Les blessures
+- Un joueur qui saigne sort immédiatement et revient quand la plaie est couverte et la tenue nettoyée.
+- Après des soins sur le terrain, le joueur sort jusqu'à la fin de la 3e attaque de son équipe. **En France, cela ne s'applique qu'aux rencontres avec un délégué national.** Détails dans le sujet « Le joueur blessé ».
+= Le gardien remplaçant entre sans le bon maillot. || Arrêt du temps, correction, et reprise pour l'équipe qui avait le ballon.
+= Trois joueurs entrent trop tôt dans la même action. || Seul le premier fautif est sanctionné : 2 min.
+= Un joueur exclu rentre après 1 min 15. || Nouvelle exclusion immédiate. Un coéquipier sort pour les 45 secondes restantes.
+? Le joueur sortant a un pied sur le terrain et le remplaçant y pose un pied. Que constates-tu ?
+a) Rien d'irrégulier
+b) Un changement irrégulier
+c) Un joueur supplémentaire
+* b | Les deux ont au moins un pied sur le terrain en même temps.
+? Un joueur entre avec un maillot de la mauvaise couleur. Quelle est la reprise ?
+a) Jet franc pour l'adversaire
+b) Jet pour l'équipe qui avait le ballon
+c) Renvoi
+* b | Directive sur les règles 4.7 et 4.8 : pas de changement de possession.
+? Pendant le match, un joueur porte une chaîne. Qui est sanctionné progressivement ?
+a) Le joueur
+b) Le responsable d'équipe
+c) Personne
+* b | Règle 4.9 : il a confirmé que l'équipement était correct.
+? Un joueur en trop entre et intercepte la passe d'une OMB. Quelle décision ?
+a) Jet franc et 2 min
+b) 7 m et 2 min
+c) 7 m et disqualification avec rapport
+* c | Règle 8.10b.
+? Combien de joueurs au maximum en championnat national senior, hors secteur professionnel ?
+a) 12
+b) 14
+c) 16
+* b | Règle 4.1, remarque. Et 4 officiels.
+
+## 5|Le gardien de but|Règle 5
+> Connaître les droits particuliers du gardien et leurs limites.
+| Autorisé | Interdit
+| Toucher le ballon de tout le corps dans sa surface, en défense (5.1) | Mettre l'adversaire en danger (5.5)
+| Se déplacer avec le ballon sans limite de pas ni de temps, sans retarder le renvoi (5.2) | Sortir avec un ballon maîtrisé (5.6)
+| Sortir sans ballon et jouer comme un joueur de champ (5.3) | Toucher ou ramener un ballon au sol hors de sa surface (5.7, 5.8)
+| Sortir avec un ballon non maîtrisé et continuer à le jouer (5.4) | Revenir dans sa surface avec le ballon (5.9)
+| Bouger au-dessus de la ligne des 4 m si un pied reste au sol sur la ligne ou derrière | Toucher de la jambe, sous le genou, un ballon qui va vers le terrain (5.10)
+- Il a quitté sa surface dès qu'une partie de son corps touche le sol à l'extérieur de la ligne.
+- S'il sort avec un ballon maîtrisé : répétition du renvoi, ou **jet franc** si le renvoi avait été sifflé.
+### La sortie sur contre-attaque
+Le gardien qui quitte sa surface pour intercepter une longue passe porte **l'entière responsabilité** du choc. S'il percute l'adversaire, il est disqualifié, même s'il touche le ballon. Si l'adversaire aurait pu s'emparer du ballon, il y a en plus un jet de 7 m.
+! Cette règle ne s'applique pas si le gardien court dans la même direction que l'adversaire, ou si le ballon est entre eux et que l'attaquant peut éviter le choc.
+@ d_gardien|17|La sortie du gardien : trois situations, trois décisions.
+= Le gardien capte la longue passe, puis percute l'attaquant dans son élan. || Disqualification. 7 m si l'attaquant aurait pu s'emparer du ballon.
+= Le gardien, dans sa surface, ramène un ballon qui roule à 6,50 m. || Jet franc.
+= Il arrête un tir, perd l'équilibre et sort ballon non contrôlé. || Le jeu continue (5.4).
+? Le renvoi a été sifflé et le gardien sort avec le ballon en main. Quelle décision ?
+a) Répétition du renvoi
+b) Jet franc
+c) 7 m
+* b | Règle 5.6. Sans coup de sifflet, on ferait répéter le renvoi.
+? Le gardien touche le ballon avant de percuter violemment l'attaquant lancé. Quelle sanction ?
+a) Aucune
+b) 2 minutes
+c) Disqualification
+* c | Commentaire de la règle 8.5 : toucher le ballon ne l'excuse pas.
+? Sur un 7 m, le gardien garde un pied sur la ligne des 4 m et lance l'autre jambe en avant. Est-ce régulier ?
+a) Oui
+b) Non
+* a | Règle 5.11, commentaire.
+? Le gardien repousse du pied un tir vers le terrain. Est-ce régulier ?
+a) Oui, il s'agit d'une action de défense
+b) Non, toujours jet franc
+* a | La règle 5.1 permet de défendre de tout le corps. La règle 5.10 vise un ballon qui se dirige déjà vers le terrain.
+? Quelles règles suit le gardien hors de sa surface ?
+a) Celles des joueurs de champ
+b) Celles du gardien, comme dans sa surface
+c) Celles du gardien, mais seulement pour les pas
+* a | Règle 5.3.
+
+## 6|La surface de but|Règle 6
+> Trouver la bonne reprise dans toutes les situations de zone.
+- Pénétrer, c'est toucher la surface ou sa ligne avec n'importe quelle partie du corps.
+| Situation | Décision
+| Attaquant avec ballon, ou sans ballon avec avantage | Renvoi (6.2a)
+| Défenseur avec avantage, sans OMB | Jet franc (6.2b)
+| Défenseur qui déjoue une OMB | Jet de 7 m (6.2c)
+| Pénétration sans avantage, ou après avoir joué le ballon sans gêner | Pas de sanction (6.3)
+### Le ballon dans la surface
+| Ballon | Touché par un coéquipier du gardien | Touché par un adversaire
+| Il roule | Jet franc | Renvoi
+| Il est immobile | Renvoi | Renvoi
+### Le joueur lance le ballon dans sa propre surface (6.7)
+| Résultat | Décision
+| Le ballon entre dans le but | But
+| Il s'immobilise, ou le gardien le touche sans qu'il entre | Jet franc
+| Il sort derrière la ligne de but | Remise en jeu
+| Il traverse la surface et ressort vers le terrain | Le jeu continue
+- Si un défenseur touche le ballon en défendant et que le gardien le contrôle ensuite : renvoi (6.6). Ce n'est pas une passe au gardien.
+@ i_ballon6m|10|Au sol, le ballon est au gardien. En l'air, il est à tous.
+= Un défenseur sous pression passe volontairement à son gardien, dans sa surface. || Jet franc pour l'attaque.
+= Un défenseur contre un tir et le gardien récupère. || Renvoi.
+= Un attaquant intercepte en l'air au-dessus de la surface et tire avant de retomber. || Régulier.
+? Un défenseur touche un ballon immobile dans sa propre surface. Quelle décision ?
+a) Jet franc
+b) Renvoi
+c) 7 m
+* b | Règle 6.5 : le ballon immobile est déjà hors jeu, d'où le renvoi. S'il roulait, ce serait un jet franc.
+? Un joueur passe à son gardien resté dans la surface, qui touche le ballon. Quelle décision ?
+a) Renvoi
+b) Jet franc
+c) Le jeu continue
+* b | Règle 6.7b.
+? Un attaquant sans ballon traverse la surface pour se démarquer et reçoit la passe. Quelle décision ?
+a) Le jeu continue
+b) Renvoi
+c) Avertissement
+* b | Il a tiré un avantage de la pénétration (6.2a).
+? Une défenseuse contre un tir et le ballon sort derrière sa ligne de but. Quelle décision ?
+a) Renvoi
+b) Remise en jeu
+c) Jet franc
+* b | Règle 11.1.
+? Un défenseur pose légèrement un orteil sur la ligne et bloque le tir d'une OMB. Quelle décision ?
+a) Jet de 7 m
+b) Jet franc
+c) Le jeu continue
+* a | Un petit contact avec la ligne suffit.
+
+## 7|Le maniement du ballon et le jeu passif|Règle 7
+> Appliquer finement les règles des pas, du dribble et du ballon hors du terrain.
+### Les limites
+- 3 secondes, 3 pas. Après une réception en l'air, la première pose compte zéro.
+- Dès que le joueur contrôle le ballon après un dribble, il doit jouer après 3 pas au plus ou dans les 3 secondes.
+- Le dribble débute dès que le joueur dirige le ballon vers le sol avec une partie quelconque de son corps.
+- Il peut dribbler à nouveau si le ballon a touché un autre joueur ou le but.
+- Toucher plusieurs fois le ballon n'est pas sanctionné s'il s'agit d'une faute de réception.
+### Situations particulières
+- Ballon qui touche un arbitre sur le terrain : le jeu continue (7.9).
+- Jouer le ballon avec une partie du corps au sol hors du terrain : jet franc (7.10).
+- Attaquant sans ballon placé volontairement hors du terrain : les arbitres lui demandent de rentrer. S'il ne le fait pas ou si l'équipe recommence : jet franc, **sans sanction personnelle**.
+### Le jeu passif
+Il est interdit de garder le ballon sans tentative reconnaissable d'attaque ou de tir, ou de retarder un jet de façon répétée. Après le geste 17, l'équipe a 4 passes au maximum. Le détail est traité dans le sujet « Le jeu passif ».
+@ i_marcher|8|Rappel : le comptage des pas selon la prise de balle.
+= Un ailier attend hors du terrain, derrière la ligne de sortie de but. || On lui demande de rentrer. À la récidive de l'équipe : jet franc.
+= Une passe touche l'arbitre et revient à la défense. || Le jeu continue.
+= Un joueur a un pied sur le terrain et l'autre en dehors, et dribble. || Jet franc : une partie de son corps touche l'extérieur.
+? Un joueur tire, le poteau renvoie le ballon, il le reprend et dribble. Il avait déjà dribblé. Quelle décision ?
+a) Dribble irrégulier
+b) Régulier
+c) Marcher
+* b | Règle 7.4 : le ballon a touché le but.
+? Un attaquant se place hors du terrain plusieurs fois. Quelle décision ?
+a) 2 minutes
+b) Avertissement
+c) Jet franc sans sanction personnelle
+* c | Règle 7.10.
+? Le ballon touche l'arbitre et entre dans le but. Quelle décision ?
+a) But
+b) Pas but
+c) Ballon à refaire jouer
+* a | Le jeu continue (7.9), donc le but est valable si toutes les autres conditions sont remplies.
+? Un joueur rate sa réception, touche deux fois le ballon, puis l'attrape. Quelle décision ?
+a) Dribble irrégulier
+b) Le jeu continue
+* b | Règle 7.7 : le ballon n'était pas encore maîtrisé.
+? Après le geste 17, quand le jeu passif est-il sifflé au plus tard ?
+a) À la réception de la 3e passe
+b) À la réception de la 4e passe
+c) À la réception de la 5e passe
+* c | Règle 7.12. Il peut l'être avant.
+
+## 8|Irrégularités et comportements antisportifs|Règle 8 ; directives sur les règles 8.5 à 8.11
+> Situer chaque faute au bon niveau et justifier la décision.
+### Ce qui est permis (8.1)
+Prendre le ballon main ouverte, contrôler l'adversaire bras pliés et l'accompagner, barrer le chemin avec le torse de façon passive.
+### Les fautes contre l'adversaire
+| Règle | Décision | Repères
+| 8.2 | Jet franc ou 7 m, en principe sans sanction | Lutte pour le ballon : arracher, barrer, retenir
+| 8.3 | Progressive | Action dirigée **exclusivement contre le corps**
+| 8.4 | 2 minutes directes | Forte intensité ou vitesse, tenir longtemps, projeter au sol, frapper tête, cou ou nuque, attaquer le bras tireur
+| 8.5 | Disqualification | Risque pour l'intégrité physique, adversaire qui ne peut pas se protéger
+| 8.6 | Disqualification avec rapport | Brutal, dangereux, intentionnel ou perfide, sans rapport avec le jeu
+@ i_criteres|9.5|Position, partie du corps, intensité, répercussions.
+### Les comportements antisportifs
+| Règle | Décision | Exemples
+| 8.7 | Progressive | Protester, déconcentrer, retarder un jet, accentuer une faute, défendre du pied, zone répétée
+| 8.8 | 2 minutes directes | Forte contestation, ballon non rendu, ballon gardé au banc, tête du gardien, empêcher un jet, simuler, zone sur but vide
+| 8.9 | Disqualification | Ballon propulsé au loin, gardien qui refuse de défendre un 7 m, ballon lancé sur un adversaire pendant un arrêt, revanche
+| 8.10 | Disqualification avec rapport | Offenses, menaces, crachat qui touche, intervention d'un officiel, OMB détruite par une entrée non autorisée
+### Tir dans la tête du gardien (8.8d)
+Trois conditions : aucun défenseur entre le tireur et le gardien, la tête est le **premier** point de contact, le gardien ne dirige pas la tête vers le ballon. Un gardien qui simule est sanctionné de 2 minutes (8.8h).
+### Les 30 dernières secondes (8.11)
+| Ballon | Faute | Décision
+| Pas en jeu | Empêcher l'exécution d'un jet et priver l'adversaire d'une chance de tir ou d'OMB | Disqualification et 7 m
+| En jeu | Joueur : 8.5, 8.6, 8.9, 8.10a, 8.10b (ii) ; officiel : 8.10a, 8.10b (i) ; prive l'adversaire d'une chance de tir | Disqualification et 7 m
+- Pas de 7 m si l'équipe marque malgré la faute.
+- Rapport écrit pour les fautes 8.6 et 8.10 seulement.
+@ d_30s|17|Les 30 dernières secondes : le raisonnement.
+~ Décembre 2026 : lancer volontairement le ballon sur un adversaire pendant un arrêt est une disqualification (8.9c). Si le lancer est fort et à courte distance, il relève de la règle 8.6, avec rapport. La règle des 30 secondes s'applique quelle que soit la durée du match, sauf règlement particulier.
+= Tireur en suspension, poussé légèrement dans le dos : il tombe sans pouvoir se protéger. || Disqualification (8.5). Le risque compte plus que l'intensité.
+= Un joueur crache vers un adversaire sans le toucher. || Disqualification (8.9). S'il le touche : avec rapport (8.10a).
+= À 59:45, un défenseur se tient à 1 m du lanceur et intercepte le jet franc. || Disqualification et 7 m (8.11a).
+= À 59:45, un défenseur est à 1 m mais ne gêne pas activement le jet. || Pas de sanction.
+? Quel critère guide la décision quand un joueur en suspension est touché ?
+a) L'intensité du contact
+b) Le risque encouru
+c) L'intention
+* b | Commentaire de la règle 8.5.
+? Un tir non entravé touche la poitrine puis la tête du gardien. Quelle décision ?
+a) 2 minutes
+b) Disqualification
+c) Pas de sanction
+* c | La tête n'est pas le premier point de contact.
+? À 59:40, un défenseur commet une faute 8.5 et prive l'attaque d'un tir. Quelle décision ?
+a) Disqualification avec rapport et jet franc
+b) Disqualification sans rapport et 7 m
+c) 2 minutes et 7 m
+* b | Règle 8.11b et directive : le rapport concerne les fautes 8.6 et 8.10.
+? Un joueur n'est touché que très légèrement et se jette au sol pour tromper l'arbitre. Quelle décision ?
+a) Avertissement
+b) 2 minutes
+c) Disqualification
+* b | Règle 8.8h. Accentuer l'effet d'une faute réelle relève de la règle 8.7d.
+? Quels sont les quatre critères de décision de la règle 8.3 ?
+a) Position du fautif, partie du corps touchée, intensité, répercussions
+b) Score, temps restant, réputation du joueur, réaction du public
+c) Âge du joueur, poste, nombre de fautes de l'équipe, lieu de la faute
+* a | Ils s'apprécient selon la situation : tir, course, contre-attaque.
+
+## 9|La validité des buts|Règle 9
+> Accorder ou refuser un but dans les cas limites.
+- Le ballon entier franchit toute la largeur de la ligne, sans irrégularité de l'attaque avant ou pendant le tir.
+- Une irrégularité de la défense n'empêche pas d'accorder le but.
+- Pas de but si un arbitre, le chronométreur ou le délégué a interrompu le jeu avant.
+- But contre son camp valable, sauf sur un renvoi exécuté par le gardien.
+- Ballon arrêté par une personne ou un objet étranger : but, si l'arbitre est convaincu qu'il serait entré.
+- Le but ne peut plus être annulé après le coup de sifflet de l'engagement, sauf intervention préalable de la table.
+@ e_but|8|La validité des buts (figure 4 du livret).
+### L'assistance vidéo
+Son usage est interdit dans les rencontres nationales et territoriales, même si la salle est équipée.
+~ Décembre 2026 : avec la vidéo, l'annulation d'un but reste possible jusqu'au jet qui suit le deuxième changement de possession. En 2025, la limite était le changement de possession suivant.
+= Le gardien exécute un renvoi et le ballon lui échappe dans son but. || Pas de but.
+= Le signal de fin retentit juste après le but, avant l'engagement. || But confirmé clairement par les arbitres, sans engagement.
+= Un ballon lancé depuis le banc arrête le tir sur la ligne. || Personne participant au match : ce n'est pas le commentaire 9.1. On applique la règle 8.10b et le 7 m si une OMB est détruite.
+? Un spectateur arrête un ballon qui allait entrer. Quelle décision ?
+a) 7 m
+b) But
+c) Jet franc
+* b | Commentaire 9.1, si l'arbitre en est convaincu. Sinon, 7 m si une OMB est détruite (14.1c).
+? L'arbitre siffle une faute, le ballon franchit ensuite la ligne. Quelle décision ?
+a) But
+b) Pas but
+* b | Le jeu était interrompu. D'où l'importance d'attendre la fin de l'action.
+? Après l'engagement sifflé, le binôme réalise que le but était irrégulier. Que faire ?
+a) Annuler le but
+b) Ne rien changer
+* b | Règle 9.2.
+? Un attaquant commet un passage en force pendant son tir, qui entre. Quelle décision ?
+a) Pas de but, jet franc pour la défense
+b) But accordé, puis engagement
+c) Pas de but, renvoi
+* a | Règle 9.1.
+
+## 10|L'engagement|Règle 10
+> Contrôler les deux formes d'engagement et les sanctionner justement.
+| Point de contrôle | Depuis la ligne médiane (10.3a) | Depuis la zone d'engagement (10.3b)
+| Lanceur | Un pied sur la ligne, l'autre dessus ou derrière ; 1,50 m de tolérance autour du centre | Ballon et lanceur entièrement dans la zone
+| Mouvement | Position gardée jusqu'au départ du ballon | Course autorisée ; ni saut, ni rebond
+| Exécution | Le ballon quitte la main | Le ballon quitte la main puis la zone, ou un coéquipier le touche dans la zone
+| Adversaires | À 3 m du lanceur | Corps entier hors de la zone, même juste derrière la ligne
+| Délai | 3 secondes | 3 secondes
+- Les coéquipiers ne dépassent pas la ligne médiane avant le coup de sifflet, sauf s'ils sont dans la zone d'engagement.
+- Au début de chaque période : tous les joueurs sont dans leur camp ou dans la zone d'engagement pour l'équipe qui engage. Après un but : les adversaires peuvent être partout, hors zone.
+@ i_engagement|11|L'engagement au début d'une période, avec zone d'engagement.
+= Le lanceur a un pied sur la ligne de la zone avant que le ballon parte, après le coup de sifflet. || Régulier : la ligne fait partie de la zone. S'il la franchit avant l'exécution : jet franc.
+= Le lanceur court dans la zone et passe à un coéquipier également dans la zone. || Régulier : l'engagement est exécuté dès que le coéquipier touche le ballon.
+= Un défenseur touche le ballon dans la zone avant l'exécution. || Irrégularité : sanction selon 8.7c ou 8.8g.
+? Le lanceur saute en passant, après le coup de sifflet. Quelle décision ?
+a) Jet refait
+b) Jet franc pour l'adversaire
+c) Le jeu continue
+* b | Règles 10.3b et 15.7, 3e paragraphe.
+? Où se place un défenseur après un but, avec zone d'engagement ?
+a) À 3 m du lanceur
+b) Dans son camp
+c) Juste à l'extérieur de la zone, s'il le souhaite
+* c | Règle 10.3b.
+? Le lanceur est dans la zone, mais le ballon est encore hors de la zone. L'arbitre peut-il siffler ?
+a) Oui
+b) Non
+* b | Le ballon et le lanceur doivent être complètement dans la zone.
+? Qui engage au début d'une prolongation ?
+a) L'équipe désignée après un nouveau tirage au sort
+b) L'équipe qui n'a pas engagé la 2e mi-temps
+c) L'équipe qui reçoit
+* a | Règle 10.1.
+
+## 11|La remise en jeu|Règle 11 ; directive sur la règle 11.4
+> Accorder et contrôler la remise en jeu, y compris dans les cas rares.
+- Elle est accordée quand le ballon entier franchit la touche, ou quand un joueur de champ défenseur le touche en dernier avant qu'il sorte derrière sa ligne de but.
+- Elle est aussi accordée si le ballon touche le plafond ou un équipement suspendu.
+| Situation | Lieu d'exécution
+| Sortie en touche | Où le ballon a franchi la ligne
+| Sortie derrière la ligne de but | Coin entre la touche et la ligne de sortie de but
+| Plafond ou équipement suspendu | Point de la touche la plus proche, face à l'endroit du contact
+- Le lanceur garde au moins un pied **sur la ligne** jusqu'au départ du ballon. Le second pied est libre.
+- Il joue vers le terrain, par une passe directe qui franchit la ligne de touche.
+- Les adversaires sont à 3 m, sauf s'ils sont juste à l'extérieur de leur surface de but.
+- Pas de coup de sifflet, sauf cas de la règle 15.5b.
+@ i_remise|7|Le pied sur la ligne : le contrôle principal.
+= Le gardien détourne un tir derrière sa ligne de but. || Renvoi, pas de remise en jeu : la règle ne vise que les joueurs de champ.
+= Sans coup de sifflet, le lanceur joue avec les deux pieds derrière la ligne. || Correction et nouvelle exécution, après coup de sifflet.
+= La même faute après un coup de sifflet. || Jet franc pour l'adversaire.
+? Le ballon touche le panneau d'affichage suspendu. Que siffles-tu ?
+a) Jet franc
+b) Remise en jeu
+c) Jet d'arbitre
+* b | Règle 11.1, contre l'équipe qui a touché le ballon en dernier.
+? Un défenseur se tient à 2 m du lanceur, au coin, juste à l'extérieur de sa surface. Est-ce régulier ?
+a) Oui
+b) Non
+* a | Règle 11.5, 2e paragraphe.
+? Le lanceur fait rebondir le ballon avant de le passer, sans coup de sifflet préalable. Que fais-tu ?
+a) Tu fais corriger et tu siffles la reprise
+b) Jet franc pour l'adversaire
+c) Avertissement
+* a | Directive sur la règle 15 et règle 15.7, 2e paragraphe.
+? Où s'exécute la remise en jeu quand le ballon sort derrière la ligne de but ?
+a) Au coin du côté concerné
+b) À hauteur de la ligne des 9 m
+c) Au milieu de la ligne de touche
+* a | À l'intersection de la touche et de la ligne de sortie de but (règle 11.3).
+
+## 12|Le renvoi|Règle 12
+> Savoir quand le ballon est hors jeu et comment le jeu reprend.
+### Quand l'accorder
+- Un attaquant a pénétré irrégulièrement dans la surface.
+- Le gardien contrôle le ballon dans sa surface, ou le ballon y est immobile.
+- Un attaquant a touché un ballon roulant ou immobile dans la surface.
+- Le ballon sort derrière la ligne de but, touché en dernier par le gardien ou un attaquant.
+### Comment l'exécuter
+- Seul le gardien l'exécute, depuis sa surface, sans coup de sifflet sauf règle 15.5b.
+- Il est exécuté quand le ballon a **complètement franchi** la ligne de surface de but.
+- Les adversaires peuvent être juste derrière la ligne, mais ne touchent le ballon qu'après son passage.
+- Une équipe qui joue sans gardien doit en faire entrer un. Les arbitres décident si un arrêt du temps est nécessaire.
+! Dès que le renvoi est accordé, le ballon est hors jeu. Même si une irrégularité survient avant l'exécution, le jeu reprend par le renvoi (règle 13.3).
+= Le gardien contrôle le ballon, puis un attaquant le pousse. || Sanction éventuelle et renvoi, pas de jet franc.
+= Un attaquant placé contre la ligne intercepte le ballon avant qu'il l'ait franchie. || Irrégularité : règle 8.7c ou 8.8g.
+= L'équipe jouait à sept joueurs de champ et obtient un renvoi. || Un gardien entre par la zone de changement. Arrêt du temps si nécessaire.
+? Quand le renvoi est-il exécuté ?
+a) Quand le ballon quitte la main
+b) Quand le ballon a complètement franchi la ligne de surface de but
+c) Quand un coéquipier touche le ballon
+* b | Règle 12.2.
+? Le gardien laisse tomber le ballon dans son but en jouant le renvoi. Quelle décision ?
+a) But
+b) Pas de but
+* b | Règles 9.1 et 15.2.
+? Un défenseur accroche un attaquant après que le renvoi est accordé. Comment le jeu reprend-il ?
+a) Jet franc
+b) 7 m
+c) Renvoi
+* c | Règle 13.3, avec la sanction personnelle éventuelle. Attention au cas des 30 dernières secondes (8.11a).
+? Un joueur de champ peut-il exécuter le renvoi ?
+a) Oui
+b) Non
+* b | Seul un joueur identifié comme gardien peut le faire.
+
+## 13|Le jet franc|Règle 13
+> Accorder le jet franc au bon moment et au bon endroit.
+### La continuité du jeu (13.2)
+- Ne pas siffler si l'équipe qui a subi la faute garde ou récupère un avantage.
+- Une sanction peut attendre la fin de l'action si l'arrêt immédiat désavantage l'équipe lésée.
+- Exception : une entrée irrégulière (règles 4.2, 4.3, 4.5 et 4.6) entraîne en principe un arrêt immédiat.
+### L'endroit
+| Situation | Lieu
+| Principe | Où la faute a été commise
+| Reprise sans faute (13.4) | Où était le ballon, après coup de sifflet
+| Arrêt pour sanctionner un défenseur | Où était le ballon, si c'est plus favorable
+| Jeu passif | Où était le ballon
+| Faute entre 6 et 9 m | Point le plus proche hors de la ligne de jet franc
+- La tolérance est nulle à la ligne de jet franc de la défense. Elle augmente jusqu'à 3 m près de la surface de l'équipe qui joue le jet.
+- Pas de tolérance si le porteur n'a pas lâché le ballon (13.5 et 8.8b).
+### Les positions
+| Moment | Coéquipier du lanceur entre 6 et 9 m
+| Avant le jet, sans influence | Laisser jouer
+| Avant le jet, avec influence | Corriger et siffler la reprise
+| Pendant le jet, sans coup de sifflet préalable | Corriger et refaire
+| Après le coup de sifflet, avant le départ du ballon | Jet franc pour la défense
+@ d_jet|17|Même faute, conséquence différente : tout dépend du coup de sifflet.
+= Une équipe fait une faute de marcher et l'adversaire récupère aussitôt le ballon. || Laisser jouer.
+= Tu arrêtes le jeu pour essuyer le sol, l'équipe A avait le ballon. || Jet franc pour A, après coup de sifflet (13.4a).
+= Le ballon était en l'air, personne ne l'avait. || Jet franc pour l'équipe qui l'avait eu en dernier (13.4b).
+? Un défenseur commet une faute passible de 2 min, mais l'attaque part seule au but. Que fais-tu ?
+a) Tu arrêtes immédiatement
+b) Tu laisses finir l'action puis tu sanctionnes
+c) Tu renonces à la sanction
+* b | Règle 13.2 : la sanction est reportée, pas supprimée.
+? Après ton coup de sifflet, un pivot franchit les 9 m avant le départ du ballon. Quelle décision ?
+a) Correction
+b) Jet franc pour la défense
+c) Avertissement
+* b | Règle 13.7, 3e paragraphe, sauf avantage.
+? Quelle tolérance sur le lieu à la ligne de jet franc de la défense ?
+a) 3 m
+b) 1,50 m
+c) Aucune
+* c | Commentaire de la règle 13.6.
+? Le joueur pénalisé garde le ballon en main et recule. Quelle décision ?
+a) Avertissement
+b) 2 minutes directes
+c) Rappel à l'ordre
+* b | Règles 13.5 et 8.8b.
+? Où joue-t-on le jet franc pour jeu passif ?
+a) À l'endroit où était le ballon à l'interruption
+b) Au centre du terrain
+c) À l'endroit où le geste 17 a été montré
+* a | Règle 7.11.
+
+## 14|Le jet de 7 mètres|Règle 14
+> Décider du 7 m sans précipitation et contrôler son exécution.
+### Quatre motifs (14.1)
+1. Une OMB est déjouée irrégulièrement par un joueur ou un officiel, **n'importe où** sur le terrain.
+2. Un coup de sifflet injustifié, qui ne vient pas des arbitres, interrompt une OMB.
+3. Une personne étrangère au jeu, ou un cas de force majeure comme une panne d'électricité, déjoue une OMB.
+4. Une infraction relève de la règle 8.11 dans les 30 dernières secondes.
+### Attendre avant de siffler (14.2)
+Si l'attaquant reste pleinement maître du ballon et de son équilibre, il n'y a pas de 7 m, même s'il rate son tir. S'il perd ce contrôle à cause de la faute, le 7 m est dû.
+### L'exécution
+| Acteur | Obligation | Irrégularité
+| Lanceur | À 1 m au plus derrière la ligne, sans la toucher, 3 s | Jet franc pour l'adversaire
+| Lanceur, après le tir | Ne rejoue pas avant contact avec un adversaire ou le but | Jet franc pour l'adversaire
+| Coéquipiers | Hors des 9 m jusqu'au départ du ballon | Jet franc pour l'adversaire
+| Adversaires | Hors des 9 m et à 3 m de la ligne des 7 m | Si pas de but : jet refait, **sans sanction**
+| Gardien | Ne franchit pas la ligne des 4 m | Si pas de but : jet refait, **sans sanction**
+- Une fois le lanceur prêt, ballon en main, le gardien ne peut plus être changé : la tentative relève de la sanction progressive (8.7c).
+@ 7m_positions|11|Les positions sur le jet de 7 m.
+= Un attaquant est retenu mais reste équilibré et tire à côté. || Pas de 7 m. Une sanction reste possible.
+= Le gardien avance au-delà des 4 m et le tir entre. || But.
+= Un attaquant entre dans les 9 m trop tôt et le tir entre. || Pas de but, jet franc pour la défense.
+? Un défenseur entre dans les 9 m avant le départ du ballon. Le tir est arrêté. Quelle décision ?
+a) 2 minutes et jet refait
+b) Jet refait sans sanction
+c) Le jeu continue
+* b | Règle 14.8.
+? Le 7 m revient du gardien vers le lanceur, qui marque. Quelle décision ?
+a) But
+b) Jet franc pour la défense
+* a | Le ballon a touché un adversaire (14.6).
+? Une panne d'électricité coupe une OMB. Quelle est la reprise ?
+a) Jet franc
+b) 7 m
+c) Engagement
+* b | Règle 14.1, dernier paragraphe.
+? Le lanceur est en place, ballon en main, et la défense change son gardien. Quelle décision ?
+a) Autorisé
+b) Sanction progressive
+c) Disqualification
+* b | Règles 14.10, 8.7c et 16.1b.
+? Un attaquant gêné garde ballon et équilibre, puis tire sur le poteau. Y a-t-il 7 m ?
+a) Oui
+b) Non
+* b | Règle 14.2 : il a pu utiliser son occasion.
+
+## 15|L'exécution des jets|Règle 15 ; directive sur la règle 15
+> Appliquer la même logique aux cinq jets.
+### Position et mouvement
+- Le lanceur est debout, ballon en main. Une partie du **même pied** reste au sol jusqu'au départ du ballon. L'autre pied est libre.
+- Exceptions : le renvoi et l'engagement depuis la zone d'engagement.
+- Tous les jets peuvent donner un but direct, sauf un but contre son camp sur renvoi.
+### Quand siffler la reprise (15.5)
+| Toujours | Selon la situation, pour les autres jets
+| Engagement et jet de 7 m | Après un arrêt du temps, un retard, une correction, une remarque ou un avertissement, et pour un jet franc de la règle 13.4
+### Traiter l'irrégularité
+| Auteur | Moment | Décision
+| Équipe du lanceur | Avant l'exécution | Corriger
+| Équipe du lanceur | Pendant, sans coup de sifflet | Corriger, siffler, refaire. Si elle perd le ballon : le jeu continue
+| Équipe du lanceur | Pendant, après coup de sifflet | Jet franc pour l'adversaire, sauf avantage
+| Équipe du lanceur | Le lanceur retouche le ballon | Jet franc pour l'adversaire, sauf avantage
+| Défenseur | Il entrave le jet | 8.7c ou 8.8g. Jet franc pour l'attaque, ou 7 m refait
+- Engagement, remise en jeu, jet franc : ne pas corriger un défenseur trop près si l'attaque joue vite sans être gênée (15.4).
+- Si tu siffles alors qu'un défenseur est mal placé, il a **le droit d'intervenir** (15.5). Vérifie donc avant de siffler.
+= Le lanceur pose le ballon au sol puis le reprend. || Il a retouché le ballon : correction ou jet franc, selon le coup de sifflet.
+= Tu siffles la reprise avec un défenseur à 2 m, qui intercepte. || Le jeu continue : l'erreur vient du coup de sifflet.
+= Un lanceur assis au sol joue vite un jet franc. || Position irrégulière : il doit être debout.
+? Sans coup de sifflet, le lanceur saute et l'adversaire récupère. Que fais-tu ?
+a) Tu fais refaire le jet
+b) Tu laisses jouer
+c) Jet franc
+* b | Règle 15.7, 2e paragraphe : le jet est considéré comme exécuté.
+? Après coup de sifflet, le lanceur garde le ballon 5 secondes. Quelle décision ?
+a) Jet franc pour l'adversaire
+b) Correction
+c) Avertissement
+* a | Règle 15.7, 3e paragraphe.
+? Tu infliges un avertissement avant un jet franc. Faut-il siffler la reprise ?
+a) Oui
+b) Non
+* a | Règle 15.5b.
+? Un défenseur est à 2 m mais l'attaque joue vite vers l'autre côté. Que fais-tu ?
+a) Tu arrêtes pour corriger
+b) Tu laisses jouer
+c) 2 minutes
+* b | Règle 15.4, 2e paragraphe.
+? Quels jets demandent toujours un coup de sifflet ?
+a) L'engagement et le jet de 7 m
+b) Le jet franc et la remise en jeu
+c) Le renvoi et l'engagement
+* a | Règle 15.5a.
+
+## 16|Les sanctions|Règle 16 ; directives sur les règles 16.8 et 16.9
+> Appliquer l'échelle des sanctions et calculer la réduction d'équipe.
+| Sanction | Limites | Effet
+| Avertissement (jaune) | 1 par joueur, 3 par équipe, 1 pour l'ensemble des officiels | Aucune réduction
+| Exclusion | 3e exclusion d'un joueur = disqualification ; 1 seule pour l'ensemble des officiels | 2 min à un joueur de moins
+| Disqualification (rouge) | Jusqu'à la fin du match | 2 min à un joueur de moins, puis l'équipe se complète
+| Disqualification avec rapport (rouge puis bleu) | Règles 8.6 et 8.10 | Même effet sur le terrain, plus un rapport
+- Un joueur déjà exclu ne reçoit plus d'avertissement.
+- L'exclusion démarre au **coup de sifflet de reprise** et se poursuit sur la période suivante.
+- Un officiel exclu reste sur le banc et l'équipe joue avec un joueur de moins.
+- Le joueur disqualifié quitte le terrain et la zone de changement, sans contact avec l'équipe. D'après la directive, il reste dans la salle jusqu'à la fin.
+### Les 4 minutes de réduction (16.9)
+| Le joueur vient de recevoir | Avant la reprise, il commet | Résultat
+| 2 minutes | Un acte antisportif | 2 min de plus : 4 min
+| Une disqualification | Un acte antisportif | 2 min de plus : 4 min
+| 2 minutes | Un acte grossier ou particulièrement grossier | Disqualification : 4 min
+| Une disqualification | Un acte grossier ou particulièrement grossier | 2 min de plus : 4 min
+@ d_4min|17|2 + 2 = 4 minutes : la seconde faute a lieu avant la reprise.
+~ Décembre 2026 : le texte de 16.9 distingue maintenant les officiels, pour qui la sanction la plus sévère s'applique, et les joueurs, pour qui les quatre exceptions à 4 minutes sont prévues.
+### Hors du temps de jeu
+| Moment | Comportement | Décision
+| Avant le match | 8.7 ou 8.8 | Avertissement
+| Avant le match | 8.6 ou 8.10a | Disqualification, mais l'équipe commence au complet
+| Après le match | Tout comportement répréhensible | Rapport écrit
+| Épreuve des 7 m | Comportement caractérisé ou répété | Disqualification seulement
+= Un joueur exclu applaudit ironiquement l'arbitre avant la reprise. || Nouvelle exclusion. Équipe réduite 4 min.
+= Un officiel déjà averti, puis un second officiel proteste. || 2 min : le contingent est commun à tous les officiels.
+= Un joueur disqualifié rentre sur le terrain plus tard dans le match. || Rapport écrit. Pas de nouvelle réduction (directive 16.8).
+? L'équipe a déjà 3 avertissements. Un 4e joueur commet une faute 8.3. Quelle sanction ?
+a) Avertissement
+b) 2 minutes
+c) Disqualification
+* b | Règle 16.3b et commentaire de la règle 16.1.
+? Un joueur reçoit sa 3e exclusion puis proteste avant la reprise. Réduction ?
+a) 2 minutes
+b) 4 minutes
+c) 6 minutes
+* b | Règle 16.9b.
+? Quand démarre une exclusion ?
+a) À l'entrée du joueur sur le banc
+b) Au geste de l'arbitre
+c) Au coup de sifflet de reprise
+* c | Règle 16.5.
+? Un officiel a un avertissement, un autre une exclusion. Un troisième proteste. Quelle sanction ?
+a) Avertissement
+b) 2 minutes
+c) Disqualification
+* c | Règle 16.6c.
+? Avant le match, un joueur menace l'arbitre. Avec combien de joueurs son équipe commence-t-elle ?
+a) Au complet
+b) Avec un joueur de moins pendant 2 minutes
+c) Avec un joueur de moins pendant 4 minutes
+* a | Règle 16.11b : disqualification sans exclusion, avec rapport.
+
+## 17|Les arbitres|Règle 17
+> Assumer les responsabilités du binôme, avant, pendant et après le match.
+### Avant
+- Contrôler terrain, buts, ballons, tenues, équipements, feuille de match et zone de changement.
+- La surveillance commence à l'arrivée sur les lieux et s'arrête au départ.
+- Un arbitre fait le tirage au sort devant son collègue et les responsables d'équipe.
+### Pendant
+| Désaccord | Décision commune impossible
+| Même équipe fautive, sanction différente (17.6) | La sanction la plus sévère
+| Équipe bénéficiaire différente (17.7) | L'avis de l'arbitre de champ
+- Dans les deux cas : consultation courte, arrêt du temps, gestes clairs et coup de sifflet de reprise.
+- Les deux arbitres comptent les buts, notent les sanctions et contrôlent le temps.
+- Le match n'est arrêté définitivement qu'après avoir tout tenté pour le mener à terme.
+### Après
+- Vérifier la feuille de match et motiver les disqualifications 8.6 et 8.10.
+- Une décision fondée sur l'observation des faits est sans appel. Seule une décision contraire aux règles peut faire l'objet d'une réclamation.
+### Arbitre absent ou blessé
+- **Absent** : remplacement à l'heure du match. On cherche d'abord un arbitre officiel neutre, puis tout arbitre officiel présent, puis un joueur désigné par chaque équipe et départagé au sort. En jeunes, on cherche d'abord un JAJ.
+- **Un arbitre blessé** : l'autre continue seul. Le blessé peut reprendre après soins, lors d'un arrêt du temps.
+= Une touche : tu désignes A, ton collègue B, sans accord possible. || L'avis de l'arbitre de champ s'impose.
+= Un spectateur aveugle les joueurs avec un laser. || Interrompre si nécessaire, demander l'arrêt, faire intervenir l'équipe qui reçoit, faire sortir la personne et rédiger un rapport.
+= Un responsable veut réclamer parce qu'il conteste un marcher. || Fait de jeu : sans appel.
+? Tu donnes 2 min, ton collègue une disqualification, sans accord. Quelle décision ?
+a) 2 minutes
+b) Disqualification
+c) L'avis de l'arbitre de champ
+* b | Règle 17.6 : la plus sévère.
+? Qui peut s'adresser aux arbitres pendant le match ?
+a) Le capitaine
+b) Le responsable d'équipe
+c) Tous les officiels
+* b | Règle 17.11.
+? Quelle décision peut faire l'objet d'une réclamation ?
+a) Un passage en force contesté
+b) Un jet refait à tort, en contradiction avec une règle
+c) L'intensité d'une faute
+* b | Règle 17.11.
+? Ton collègue se blesse et ne peut pas reprendre. Aucun remplaçant. Que se passe-t-il ?
+a) Tu diriges seul jusqu'au bout
+b) Le match est arrêté définitivement
+c) Un officiel d'équipe le remplace
+* a | Règle 17.5.
+
+## 18|Le secrétaire et le chronométreur|Règle 18
+> Répartir clairement les tâches avec la table.
+| Chronométreur | Secrétaire | Ensemble
+| Temps de jeu | Composition des équipes | Joueurs et officiels dans la zone de changement
+| Arrêts du temps | Feuille de match | Entrées et sorties
+| Temps d'exclusion | Joueurs arrivés après le début | Nombre d'attaques après des soins
+- En général, seul le chronométreur (ou le délégué) interrompt le jeu.
+- Sans tableau mural, il informe les responsables du temps joué ou restant.
+- Sans signal automatique, il donne lui-même le signal de fin.
+- Si le tableau n'affiche pas les exclusions, il pose sur la table un carton avec le numéro du joueur et l'heure de sa rentrée.
+### Le briefing d'avant-match
+Quatre points à régler ensemble : le signal d'arrêt du temps, la procédure de TME, les entrées irrégulières, l'affichage des exclusions.
+@ table|7|La table, partenaire du binôme.
+= Le tableau n'affiche pas les exclusions. || Carton avec numéro et heure de rentrée.
+= Le secrétaire voit un joueur non inscrit entrer. || Il alerte le chronométreur, qui interrompt le jeu.
+= Un joueur arrive à la 10e minute. || Il se présente à la table, qui l'autorise et l'inscrit.
+? Qui contrôle le temps d'exclusion ?
+a) Le secrétaire
+b) Le chronométreur
+c) L'arbitre de but
+* b | Règle 18.1.
+? Qui surveille les entrées et sorties ?
+a) Le secrétaire seul
+b) Le chronométreur seul
+c) Les deux
+* c | Règle 18.1, 3e paragraphe.
+? Qui donne le signal de fin sans installation automatique ?
+a) Le chronométreur
+b) L'arbitre de champ
+c) Le secrétaire
+* a | Règle 18.2.
+? Que doit indiquer le carton posé sur la table pour un exclu ?
+a) Son numéro et l'heure de sa rentrée
+b) Son nom et le motif de l'exclusion
+c) Son numéro et le score
+* a | Règle 18.2.
+
+## 19|Les gestes de l'IHF|Les gestes, pages 58 à 63
+> Utiliser les 17 gestes dans le bon ordre et au bon moment.
+| Catégorie | Gestes | Usage
+| Direction | 7 et 9 | Immédiat, à chaque jet franc ou remise en jeu
+| Sanctions | 13 et 14 | Obligatoires, après la direction
+| Explication | 1 à 6 et 11 | Quand l'explication est utile
+| Obligatoires si la situation existe | 12, 15 et 16 | But, arrêt du temps, autorisation d'entrer
+| Selon appréciation | 8, 10 et 17 | Renvoi, distance, avertissement de jeu passif
+- Ordre : **direction**, puis **explication** si utile, puis **sanction**.
+- Le geste 11 est obligatoire si le jeu passif est sifflé sans geste 17 préalable.
+- Arrêt du temps : trois coups de sifflet brefs et geste 15. But : deux coups brefs et geste 12.
+- Le carton bleu, après le rouge, annonce un rapport. Le carton blanc concerne le protocole commotion cérébrale.
+@ e_gestes1|9.5|Gestes 1 à 6.
+@ e_gestes2|9.5|Gestes 7 à 12.
+@ e_gestes3|10|Geste 13 : les cartons.
+@ e_gestes4|10|Gestes 14 à 17.
+= Jet franc et 2 minutes pour un joueur qui ceinture. || Geste 9, puis geste 4, puis arrêt du temps (15) et geste 14.
+= Un attaquant seul refuse de tirer : jeu passif immédiat. || Geste 9 puis geste 11, obligatoire ici.
+= Une faute 8.6. || Arrêt du temps, carton rouge, puis carton bleu.
+? Quel geste vient en premier sur un jet franc ?
+a) L'explication
+b) La direction
+c) La sanction
+* b | Geste 9, immédiatement.
+? Quand le geste 11 est-il obligatoire ?
+a) Toujours
+b) Si le jeu passif est sifflé sans geste 17 préalable
+c) Jamais
+* b | Introduction du chapitre « Les gestes ».
+? Que signifie le carton bleu ?
+a) Commotion cérébrale
+b) Rapport écrit
+c) TME
+* b | Il est montré à titre informatif, après le carton rouge.
+? Quel geste autorise deux personnes à entrer pour un blessé ?
+a) 14
+b) 15
+c) 16
+* c | Il accompagne le geste 15.
+? Combien de coups de sifflet pour un arrêt du temps ?
+a) Un coup long
+b) Deux coups longs
+c) Trois coups brefs
+* c | Règle 2.9.
+
+## 20|Le jet franc après le signal de fin|Interprétation n° 1 (règles 2.4 à 2.6)
+> Gérer le dernier jet vite, fermement et sans oubli.
+### Deux situations
+- **L'équipe ne cherche pas à marquer** : le jet est considéré comme exécuté si le joueur, à peu près bien placé, laisse tomber le ballon ou le remet aux arbitres.
+- **L'équipe veut marquer** : placer rapidement les joueurs et faire exécuter sans discussion.
+### Les restrictions
+| Équipe qui attaque | Équipe qui défend
+| Un seul remplacement | Un joueur de champ peut être remplacé par un gardien, si elle jouait sans gardien au signal
+| Coéquipiers à 3 m au moins du lanceur | Remplacement du gardien blessé autorisé
+| Coéquipiers hors de la ligne de jet franc | À 3 m du lanceur, ou juste devant leur surface de but
+- Faute d'un défenseur : sanction personnelle et jet refait. La règle 8.11a **ne s'applique pas** à ces jets.
+- Faute du lanceur ou d'un coéquipier après le coup de sifflet : le but n'est pas valable et le match est terminé.
+- Tir dans la tête d'un défenseur qui ne la dirige pas vers le ballon : 2 minutes pour le tireur (8.8e).
+### Ta routine
+1. Signal de fin : garder les joueurs sur le terrain.
+2. Fixer le lieu du jet et contrôler le nombre de remplacements.
+3. Placer les attaquants, puis les défenseurs.
+4. Siffler, regarder le pied du lanceur et la ligne des 9 m.
+5. Juger le résultat immédiat et clore le match.
+= Le lanceur saute en tirant et marque. || But refusé, fin du match.
+= L'équipe qui attaque veut remplacer deux joueurs. || Un seul remplacement. Une entrée irrégulière est sanctionnée selon 4.5.
+= À +3 buts, le joueur pose le ballon et va saluer. || Le jet est considéré comme exécuté.
+? Combien de remplacements l'équipe qui attaque peut-elle faire ?
+a) 0
+b) 1
+c) Autant qu'elle veut
+* b | Règle 2.5.
+? Un défenseur se rapproche à 1 m et contre le dernier jet. Quelle décision ?
+a) Fin du match
+b) Sanction et jet refait
+c) Disqualification et 7 m
+* b | Directive sur les règles 2.6 et 8.11a.
+? Un coéquipier franchit les 9 m après le coup de sifflet et le tir entre. Quelle décision ?
+a) But
+b) Pas de but, fin du match
+c) Jet refait
+* b | Règles 13.7 et 2.6 : le jet est irrégulier et ne donne pas de jet franc à l'adversaire.
+? Un défenseur de champ se blesse avant ce dernier jet. Peut-on le remplacer ?
+a) Oui
+b) Non
+* b | L'exception ne concerne que le gardien (directive sur la règle 2.5).
+
+## 21|L'arrêt du temps de jeu|Interprétation n° 2 (règle 2.8)
+> Savoir quand arrêter le chronomètre au-delà des cas obligatoires.
+### Les situations où il est normalement donné
+- Influence extérieure, comme un sol à essuyer.
+- Joueur qui semble blessé.
+- Équipe qui cherche clairement à gagner du temps.
+- Ballon qui touche le plafond et part très loin.
+- Entrée d'un gardien pour un renvoi.
+### Les trois questions à te poser
+1. L'absence d'arrêt désavantage-t-elle une équipe ?
+2. Cette équipe est-elle justement celle qui fait traîner le jeu ? Dans ce cas, l'arrêt n'a pas de raison d'être.
+3. L'interruption sera-t-elle longue ? Pour une blessure, mieux vaut arrêter le temps.
+! Un ballon sorti du terrain n'impose pas un arrêt. Mets vite le ballon de réserve en jeu.
+= À 58:30, l'équipe qui mène d'un but tarde à jouer un jet franc. || Arrêt du temps : sinon, l'adversaire est désavantagé.
+= À 58:30, une équipe mène de 12 buts et il faut essuyer le sol. || L'arrêt n'est pas forcément nécessaire.
+= Un joueur reste au sol en milieu de période. || Arrêt du temps de préférence.
+? Laquelle de ces situations impose un arrêt du temps ?
+a) Un sol à essuyer
+b) Une exclusion
+c) Un ballon sorti
+* b | Règle 2.8a.
+? L'équipe menée traîne elle-même. Faut-il arrêter le temps pour elle ?
+a) Oui
+b) Non
+* b | Elle provoque le désavantage qu'elle subirait.
+? Le ballon part en tribune. Quel est le premier réflexe ?
+a) Arrêter le temps
+b) Utiliser vite le ballon de réserve
+c) Attendre
+* b | Interprétation n° 2 et règle 3.4.
+? Quel est le critère principal pour un arrêt non obligatoire ?
+a) Le désavantage créé pour une équipe
+b) Le score au moment de l'interruption
+c) La demande du responsable d'équipe
+* a | La durée prévue de l'interruption compte aussi.
+
+## 22|Le temps mort d'équipe|Interprétation n° 3 (règle 2.10)
+> Accorder ou refuser un TME et le faire respecter.
+### La procédure
+1. Un officiel pose le carton vert devant le chronométreur. Son équipe **possède le ballon**.
+2. Le chronométreur siffle, arrête le temps, fait le geste 15 et montre le banc concerné.
+3. Les arbitres confirment. Le chronométreur lance un second chronomètre.
+4. À 50 secondes, signal sonore. À 60 secondes, reprise.
+5. Reprise par le jet en cours ou, si le ballon était en jeu, par un jet franc à l'endroit du ballon.
+### Combien
+| Rencontre | TME par équipe
+| 2 × 30 min, championnat de France, secteur professionnel | 3, dont 2 au plus par mi-temps et 1 dans les 5 dernières minutes
+| Autres rencontres | 1 par mi-temps
+| Prolongations | Aucun
+- Avec trois TME, l'adversaire doit avoir eu le ballon entre deux TME de la même équipe.
+- Les 5 dernières minutes commencent à 25:00 ou 55:00.
+- Une équipe qui a pris deux TME en 1re mi-temps ne reçoit que le carton n° 3.
+- Une faute pendant le TME est sanctionnée comme pendant le jeu. Un arbitre passe brièvement à la table.
+### Si le TME est accordé au mauvais moment
+Si l'équipe perd le ballon avant le coup de sifflet, le carton est rendu. Si le chronométreur interrompt à tort une OMB adverse : jet de 7 m.
+= Carton posé, puis interception avant le coup de sifflet. || TME refusé, carton rendu, le jeu continue.
+= Pendant le TME, un joueur insulte un adversaire. || Même sanction qu'en jeu : disqualification avec rapport (8.10a).
+= À 56:00, une équipe qui a déjà pris un TME à 55:30 en demande un autre. || Refus : un seul dans les 5 dernières minutes.
+? Une équipe demande un TME alors que l'adversaire a le ballon. Quelle réponse ?
+a) Accordé
+b) Refusé
+c) Accordé à la prochaine perte de balle
+* b | Il faut posséder le ballon.
+? Match de 2 × 25 min hors championnat de France. Combien de TME par équipe ?
+a) 1 par mi-temps
+b) 3 au total
+c) 2 par mi-temps
+* a | Règle 2.10, précision française.
+? Quand le signal de reprise retentit-il ?
+a) À 45 secondes
+b) À 50 secondes
+c) À 60 secondes
+* b | Il annonce la reprise dans 10 secondes.
+? Le chronométreur siffle à tort un TME et coupe une OMB. Quelle reprise ?
+a) Jet de 7 m
+b) Jet franc
+c) Engagement
+* a | Interprétation n° 7, B.1.
+
+## 23|Le jeu passif|Interprétation n° 4 (règles 7.11 et 7.12) ; annexe n° 1
+> Reconnaître la tendance, lever le bras au bon moment et compter les passes.
+### Lire l'attaque
+| Phase | Ce qui est admis
+| Construction normale | Première attaque placée : remplacements, passes préparatoires, mise en place
+| Construction plus courte | Après un jet franc, une remise en jeu ou une action sans résultat : environ 4 à 6 passes, à titre indicatif
+| Action ciblée | Changement de rythme, contact avec la défense, danger vers le but
+### Lever le bras (geste 17)
+- Remontée lente du terrain.
+- Retard dans l'exécution d'un jet. Le geste se montre quand le ballon est de nouveau en jeu.
+- Remplacement tardif, alors que tous sont placés et que la construction a commencé.
+- Construction trop longue : passes sans danger, réceptions arrêtées, courses parallèles, ballon qui recule.
+- Une défense active et **sans faute** doit être récompensée. Une défense qui casse le jeu par des fautes, non.
+- Ne pas lever le bras pendant un vrai changement de rythme, ni en général juste après un jet franc.
+### Baisser le bras
+1. Le tir revient à l'attaque depuis le gardien ou le montant, ou donne une remise en jeu ou un renvoi à l'attaque.
+2. Un joueur ou un officiel de la défense reçoit une sanction personnelle.
+L'équipe a droit à une nouvelle construction normale. L'attaque terminée fait aussi cesser le geste.
+@ d_passif|17|Du geste 17 à la 5e passe.
+### Compter les passes (annexe n° 1)
+| Avant la 4e passe | Comptée ?
+| Passe contrôlée, même touchée par un défenseur | Oui
+| Ballon touché par un défenseur et rendu au passeur | Oui
+| Ballon dévié hors du terrain par un défenseur | Non
+| Faute sur le passeur ou le receveur, ballon non contrôlé | Non
+| Tir contré par un défenseur et repris par l'attaque | Oui
+| Tir contré par un défenseur et sorti du terrain | Non
+- Un jet franc ou une remise en jeu n'interrompt pas le compte.
+- **Après la 4e passe** : si un jet est accordé, ou si le tir est contré et revient à l'attaque ou sort, une passe supplémentaire est permise.
+- Avant la 5e passe, tu peux déjà siffler si le porteur reste immobile, si l'attaque recule ou si elle provoque des fautes.
+### Jeu passif immédiat, sans geste 17
+- Un attaquant seul face au but renonce à une OMB.
+- Un ailier totalement libre saute dans la surface et repasse à un coéquipier sans danger.
+- Face à une défense homme à homme dans son camp, l'équipe ne cherche pas à attaquer.
+Le geste 11 est alors obligatoire.
+= Bras levé, 3 passes faites, jet franc pour l'attaque. || Le compte reprend à 3.
+= Bras levé, le poteau renvoie le tir à l'attaque. || Bras baissé, nouvelle construction normale.
+= Bras levé, un défenseur reçoit 2 minutes. || Bras baissé, nouvelle construction normale.
+= Après la 4e passe, le tir est contré et sort en touche. || Remise en jeu et une passe supplémentaire.
+? Bras levé. Une passe est déviée en touche par un défenseur. Est-elle comptée ?
+a) Oui
+b) Non
+* b | Annexe 1, situation 4.
+? Bras levé. Un défenseur touche la passe, mais le receveur la contrôle. Est-elle comptée ?
+a) Oui
+b) Non
+* a | Annexe 1, situation 2.
+? Après la 4e passe, un tir non touché est récupéré par un attaquant. Quelle décision ?
+a) Passe supplémentaire
+b) Jeu passif
+c) Bras baissé
+* b | Annexe 1, après la 4e passe, situation 1.
+? Le gardien repousse le tir en touche. Que fais-tu du geste 17 ?
+a) Tu le maintiens
+b) Tu l'annules
+* b | La remise en jeu revient à l'attaque après une parade.
+? Pendant la construction, le gardien de l'équipe qui attaque reprend sa place à la suite d'un joueur de champ supplémentaire. Ce changement est-il un indice de jeu passif ?
+a) Oui
+b) Non
+* b | Section B.3 : l'entrée du gardien n'a pas d'influence sur l'évaluation.
+? Une équipe subit une forte défense faite de fautes répétées. Lèves-tu le bras aussi vite que face à une défense active ?
+a) Oui
+b) Non
+* b | Seule la défense active et sans faute est récompensée.
+
+## 24|L'exécution de l'engagement|Interprétation n° 5 (règle 10.3)
+> Favoriser l'engagement rapide sans créer d'injustice.
+- Le but de la règle est d'encourager l'engagement rapide. Évite d'être pointilleux.
+- L'arbitre de champ se tient prêt à siffler dès que le porteur est bien placé.
+- Noter le but ne doit pas retarder le contrôle des positions.
+- Les coéquipiers peuvent franchir la ligne médiane dès le coup de sifflet.
+- Sans zone d'engagement : quelques centimètres ne comptent pas. L'essentiel est que personne ne se sente lésé par le lieu ou le moment.
+### Ta routine après un but
+1. Valider le but (geste 12) et regarder la table.
+2. Se placer pour voir le lanceur et la ligne médiane.
+3. Contrôler ballon, lanceur, coéquipiers, adversaires.
+4. Siffler. Noter ensuite.
+= Le point central est caché par une publicité. || Estimer la position correcte.
+= Un coéquipier a deux mètres d'avance au-delà de la médiane avant le coup de sifflet. || Ne pas siffler. Faire corriger d'abord.
+= Le lanceur est à 1 m du centre, sur la ligne médiane. || Régulier : tolérance de 1,50 m.
+? L'équipe engage vite et tu notes encore le but. Quelle est la priorité ?
+a) Finir de noter
+b) Contrôler les positions et siffler
+c) Arrêter le temps
+* b | Interprétation n° 5.
+? Un coéquipier franchit la médiane juste après le coup de sifflet, avant le départ du ballon. Est-ce régulier ?
+a) Oui
+b) Non
+* a | Exception au principe général des jets.
+? Le lanceur est à 30 cm du centre estimé. Que fais-tu ?
+a) Tu fais recommencer
+b) Tu laisses jouer
+* b | La tolérance est de 1,50 m.
+? Quel est l'objectif de cette interprétation ?
+a) Encourager l'engagement rapide
+b) Ralentir la reprise du jeu
+c) Laisser à la défense le temps de se replacer
+* a | Tout en évitant tout sentiment d'injustice.
+
+## 25|L'occasion manifeste de but|Interprétation n° 6 (règle 14.1) ; directive sur le but vide
+> Reconnaître une OMB avec des critères stables.
+| Cas | Conditions
+| a) À la surface de but | Le joueur maîtrise ballon et équilibre, peut tirer, et aucun adversaire ne peut l'en empêcher régulièrement
+| b) En contre-attaque | Il court ou dribble seul vers le gardien, sans qu'aucun autre adversaire puisse s'interposer
+| c) But vide | Le gardien a quitté sa surface et l'adversaire, maître du ballon, peut clairement tirer dans le but vide
+- Les cas a et b existent aussi si le joueur est **prêt à recevoir** le ballon. En a, aucun adversaire ne doit pouvoir le récupérer régulièrement. En b, il s'agit du gardien qui sort et le heurte : la position des autres défenseurs n'a alors pas d'importance.
+- But vide : le joueur doit **avoir le ballon et tenter clairement** de tirer directement. Cela vaut que le ballon soit en jeu ou non. En cas de jet, le lanceur et ses coéquipiers doivent être bien placés.
+### Les quatre questions
+1. Ballon maîtrisé, ou réception certaine ?
+2. Équilibre maîtrisé avant la faute ?
+3. Un adversaire pouvait-il intervenir régulièrement ?
+4. La faute a-t-elle vraiment détruit l'occasion ?
+= Un ailier démarqué à 6 m est tiré par le maillot et perd le ballon. || 7 m et sanction.
+= Un joueur en contre-attaque est poussé, mais un défenseur est devant lui. || Pas d'OMB : jet franc et sanction selon la faute.
+= But vide : un défenseur ceinture un joueur qui arme un tir direct de 25 m. || 7 m.
+= But vide : le joueur ceinturé cherchait une passe. || Jet franc : il ne tentait pas de tirer.
+? Le ballon est encore en l'air vers un pivot libre à 6 m. Il est retenu. OMB possible ?
+a) Oui
+b) Non, il n'a pas le ballon
+* a | Il est prêt à recevoir et personne ne peut récupérer le ballon régulièrement.
+? But vide : que faut-il pour une OMB ?
+a) Que le ballon soit dans son camp
+b) Que le joueur ait le ballon et tente clairement de tirer directement
+c) Que le gardien soit sur le banc
+* b | Directive sur la règle 14.1.
+? Un attaquant perd l'équilibre tout seul, puis un défenseur le touche. Est-ce une OMB ?
+a) Oui
+b) Non
+* b | Il ne maîtrisait plus son équilibre avant la faute.
+? Une OMB peut-elle exister à 30 m du but ?
+a) Oui
+b) Non
+* a | En contre-attaque ou sur but vide. Le 7 m s'accorde n'importe où sur le terrain (14.1a).
+
+## 26|L'intervention du chronométreur ou du délégué|Interprétation n° 7 (règle 18.1)
+> Choisir la bonne reprise après un coup de sifflet de la table.
+| Motif | Comportement de la table | Reprise
+| Changement irrégulier ou joueur supplémentaire | Arrêt immédiat | Jet franc. 7 m si une OMB est déjouée
+| Joueur supplémentaire pendant une OMB | Arrêt immédiat | 7 m et disqualification avec rapport (8.10b)
+| Autre motif, chronométreur | Attendre le prochain arrêt | S'il siffle quand même : jet franc pour l'équipe qui avait le ballon, 7 m si OMB
+| Autre motif, délégué | Peut arrêter immédiatement | Jet franc contre l'équipe fautive, 7 m si OMB
+- Jeu déjà interrompu : reprise par le jet correspondant à la situation.
+- Le chronométreur **ne peut pas imposer** une sanction personnelle pour ce que les arbitres n'ont pas vu. Les arbitres peuvent faire une remarque.
+- Les sanctions recommandées par le délégué **doivent être appliquées**.
+- Une infraction 8.6 ou 8.10 donne lieu à un rapport, même sans avoir été vue par les arbitres.
+### L'avantage sur une entrée irrégulière
+Pendant une OMB, les arbitres ou le délégué peuvent laisser finir l'action si le fautif n'interfère pas directement. L'action va alors à son terme et la règle 8.10b (ii) ne s'applique pas.
+~ Décembre 2026 : le texte précise que le chronométreur arrête toujours le jeu immédiatement. Seuls les arbitres et le délégué peuvent appliquer l'avantage.
+= Le chronométreur siffle un changement irrégulier de la défense pendant une OMB. || 7 m et 2 minutes.
+= Le chronométreur signale une insulte que tu n'as pas entendue. || Pas de sanction immédiate. Remarque possible et rapport (8.10).
+= Le délégué signale la même insulte. || Tu appliques la disqualification recommandée, avec rapport.
+? Le chronométreur coupe le jeu pour une protestation du banc de la défense, sans OMB. Quelle reprise ?
+a) Jet franc pour l'équipe qui avait le ballon
+b) Jet franc pour la défense
+c) 7 m
+* a | Interprétation n° 7, B.1.
+? Le délégué te demande d'exclure un officiel pour un comportement que tu n'as pas vu. Que fais-tu ?
+a) Tu refuses
+b) Tu appliques
+c) Tu fais un rapport seulement
+* b | Interprétation n° 7, B.2.
+? Changement irrégulier de la défense, sifflé pendant une OMB, sans intervention du fautif. Quelle décision ?
+a) Jet franc et 2 min
+b) 7 m et 2 min
+c) 7 m et disqualification
+* b | Directive sur les règles 8.5 à 8.10b, situation b.
+? Un officiel entre sur le terrain, sans OMB. Quelle décision ?
+a) Jet franc et sanction progressive
+b) 7 m
+c) Disqualification avec rapport
+* a | Même directive, situation d.
+? Le chronométreur voit un comportement antisportif au banc. Que doit-il faire en principe ?
+a) Attendre le prochain arrêt et informer les arbitres
+b) Siffler tout de suite
+c) Sanctionner lui-même le banc
+* a | Interprétation n° 7, B.1.
+
+## 27|Le joueur blessé|Interprétation n° 8 (règle 4.11)
+> Appliquer la procédure des soins et ses exceptions.
+! En France, la sortie obligatoire pendant trois attaques ne s'applique qu'aux rencontres avec un **délégué national**.
+### La procédure
+1. Tu es certain que le joueur a besoin de soins sur place : gestes 15 et 16 immédiatement.
+2. Tu n'es pas certain : tu lui demandes de sortir pour être soigné. S'il ne peut pas, gestes 15 et 16.
+3. Deux personnes autorisées entrent, uniquement pour soigner.
+4. Après les soins, le joueur sort. Il revient après la 3e attaque de son équipe.
+### Compter les attaques
+- Une attaque commence avec la possession et se termine par un but ou une perte de balle.
+- Si l'équipe avait le ballon au moment des soins, cette attaque est **la première**.
+- La table ou les délégués comptent et préviennent l'équipe.
+- Le joueur peut revenir au début de la période suivante, quel que soit le compte.
+- S'il est exclu pendant ce temps, il revient à la fin de l'exclusion, quel que soit le compte.
+@ d_blessure|17|Compter les trois attaques.
+### Deux exceptions
+- La blessure vient d'une faute adverse sanctionnée progressivement par les arbitres.
+- Le gardien est touché à la tête par le ballon.
+- Plusieurs blessés d'une même équipe : jusqu'à deux personnes par blessé peuvent être autorisées.
+### Le gardien touché et incapable d'agir
+La protection du gardien est prioritaire. On n'accorde jamais de 7 m pour cette interruption.
+| Où est le ballon | Reprise
+| Sorti, ou au sol dans la surface | Arrêt immédiat et jet correspondant
+| En l'air au-dessus de la surface | Attendre une ou deux secondes, puis jet franc pour l'équipe qui prend le ballon
+| Il revient à un attaquant | Arrêt immédiat, jet franc pour l'attaque
+= Un joueur soigné après une faute sanctionnée de 2 min. || Il peut rester : première exception.
+= Un soignant donne des consignes tactiques. || Comportement antisportif : sanction progressive.
+= Une troisième personne entre sans autorisation. || Entrée irrégulière, sanctionnée.
+? L'équipe avait le ballon au moment des soins. Que vaut cette attaque ?
+a) Elle ne compte pas
+b) Elle est la première
+c) Elle compte double
+* b | Interprétation n° 8, point b.
+? Le gardien reçoit un tir en pleine tête et est soigné sur place. Doit-il sortir trois attaques ?
+a) Oui
+b) Non
+* b | Seconde exception.
+? Le match n'a pas de délégué national. Le joueur soigné doit-il attendre trois attaques ?
+a) Oui
+b) Non
+* b | Règle 4.11, remarque française.
+? Le gardien est à terre et le ballon revient à un attaquant. Quelle reprise ?
+a) 7 m
+b) Jet franc pour l'attaque
+c) Renvoi
+* b | Directive « Gardien de but blessé », situation e.
+? Le joueur soigné pendant la 29e minute peut-il débuter la 2e mi-temps ?
+a) Oui
+b) Non
+* a | Règle 4.11, 3e paragraphe.
+
+## 28|Le règlement des zones de changement|Règlement des zones de changement
+> Faire respecter le banc sans conflit.
+- Seules les personnes inscrites sur la feuille de match sont admises. Un interprète se place derrière.
+- La tenue des officiels ne doit pas créer de confusion avec les joueurs de champ adverses.
+- **Un seul officiel** est debout ou se déplace, dans la zone de managérat.
+- Le responsable peut quitter la zone, par exemple pour parler à la table. Un officiel peut en sortir pour poser le carton vert, mais pas attendre à la table, carton en main.
+- Les joueurs sont assis. Ils peuvent s'échauffer derrière le banc, **sans ballon**, si cela ne gêne pas.
+- Un officiel qui quitte la zone pour une autre place perd le droit de diriger son équipe. Il reste soumis aux sanctions.
+| Moment de l'infraction | Conséquence
+| Avant le match | Le match ne commence pas tant que le problème n'est pas réglé
+| Pendant le match | Il est réglé à la prochaine interruption, avant de reprendre
+@ e_zone|12|Zone de changement et zone de managérat (figure 3 du livret, cotes en cm).
+### Une gestion graduée
+1. Un regard ou un geste calme.
+2. Un rappel au responsable d'équipe, à l'occasion d'un arrêt.
+3. La sanction progressive, puis 2 minutes, puis disqualification.
+Les deux premiers paliers sont un conseil de gestion. Ils ne remplacent pas la sanction quand le comportement l'impose.
+= Deux officiels debout en permanence. || Rappel, puis sanction progressive.
+= Un entraîneur monte en tribune et continue à diriger. || Il a perdu ce droit : il doit revenir au banc.
+= Des remplaçants s'échauffent avec un ballon. || Interdit : faire ranger le ballon.
+? Combien d'officiels peuvent être debout en principe ?
+a) 1
+b) 2
+c) Tous
+* a | Point 5 du règlement.
+? Un officiel attend à la table avec le carton vert. Est-ce permis ?
+a) Oui
+b) Non
+* b | Il peut venir le poser, pas attendre.
+? Où commence la zone de managérat ?
+a) À la ligne médiane
+b) À 3,50 m de la ligne médiane
+c) À 4,50 m
+* b | Elle se termine à 8 m de la ligne de sortie de but.
+? Une personne non inscrite est sur le banc avant le match. Que fais-tu ?
+a) Tu ne lances pas le match avant son départ
+b) Tu lances le match et tu l'exclus 2 minutes
+c) Tu lances le match et tu rédiges un rapport
+* a | Point 4 du règlement.
+
+## 29|Le but vide et le tir intercepté dans la zone|Directive sur la règle 8.8i
+> Distinguer six situations très proches.
+Un défenseur revient depuis le terrain et intercepte un tir vers son but vide. Tout dépend de **l'ordre** entre le ballon et la surface de but.
+| Ordre des actions | Joueur de champ | Gardien
+| Attrape le ballon sur le terrain, puis entre dans la surface | Jet franc, sans sanction | Jet franc, sans sanction
+| Saute, attrape en l'air, puis retombe dans la surface | 7 m et 2 minutes | 7 m, sans sanction
+| Entre dans la surface, puis touche le ballon | 7 m et 2 minutes | 7 m, sans sanction, **s'il touche encore le terrain hors de la surface**
+- La différence : le gardien a le droit d'être dans sa surface, le joueur de champ non.
+- Un gardien entièrement revenu dans sa surface défend normalement.
+@ d_butvide|17|Ballon d'abord ou surface d'abord ?
+= Le joueur de champ contrôle le ballon à 7 m, puis son élan l'emmène dans la surface. || Jet franc, sans sanction.
+= Un joueur de champ, un pied dans la surface, repousse le tir. || 7 m et 2 minutes.
+= Le gardien, revenu avec les deux pieds dans sa surface, arrête le tir. || Régulier.
+? Un joueur de champ saute depuis le terrain, capte le ballon et retombe dans la surface. Quelle décision ?
+a) Jet franc
+b) 7 m et 2 minutes
+c) 7 m sans sanction
+* b | Cas b de la directive.
+? Le gardien fait exactement la même action. Quelle décision ?
+a) 7 m sans sanction
+b) 7 m et 2 minutes
+c) Régulier
+* a | Cas f de la directive.
+? Le gardien attrape le ballon sur le terrain puis entre dans sa surface. Quelle décision ?
+a) Jet franc sans sanction
+b) 7 m
+c) 2 minutes
+* a | Cas d de la directive, cohérente avec la règle 5.9.
+? Pourquoi le joueur de champ est-il sanctionné et pas le gardien ?
+a) Seul le gardien a le droit d'être dans la surface
+b) Le gardien ne peut jamais être sanctionné
+c) Le joueur de champ a touché le ballon en dernier
+* a | Règles 6.1 et 8.8i.
+
+## 30|Disqualification : avec ou sans rapport|Directives sur les règles 8.5, 8.6, 8.10 et 16.8
+> Justifier le choix du carton bleu et rédiger un rapport utile.
+### Les critères de la règle 8.6
+| Terme | Ce que cela signifie
+| Particulièrement brutal | Violence, coup non contrôlé, acte sans scrupules ou malveillant
+| Particulièrement dangereux | Adversaire sans protection, risque extrême pour la santé
+| Intentionnel | Acte délibéré contre le corps, dans le seul but d'anéantir l'action
+| Perfide | Acte sournois ou caché, loin du ballon
+| Sans rapport avec le jeu | Aucun lien tactique avec le match
+- Pendant le match, les conséquences sont les mêmes avec ou sans rapport. Le rapport permet à l'instance de décider des suites.
+- Le responsable d'équipe et le délégué sont informés immédiatement. Rouge, puis bleu.
+### Un rapport utile
+1. Minute, score, numéro et nom du joueur.
+2. Position des joueurs et du ballon.
+3. L'acte précis : geste, partie du corps, intensité.
+4. Les conséquences pour l'adversaire.
+5. La règle appliquée (8.6, 8.10a ou 8.10b).
+Décris des faits, sans jugement sur la personne. Ce modèle est un conseil de rédaction : utilise le support demandé par ton instance.
+= Rapport : « Il a été très violent et de mauvaise foi. » || Insuffisant : aucun fait vérifiable.
+= Rapport : « À 42:10, le n° 7 frappe du poing le n° 12 au visage, ballon à 15 m. » || Exploitable : heure, auteur, acte, lieu.
+? Un joueur frappe un adversaire loin du ballon. Quelle décision ?
+a) 2 minutes
+b) Disqualification sans rapport
+c) Disqualification avec rapport
+* c | Acte perfide et sans rapport avec le jeu (8.6).
+? Un défenseur, en retard, fait chuter un tireur en suspension en jouant le ballon. Quelle est la règle la plus probable ?
+a) 8.4
+b) 8.5
+c) 8.10
+* b | Mise en danger, sans élément brutal, intentionnel ou perfide.
+? Pendant le match, la réduction est-elle plus longue avec un rapport ?
+a) Oui
+b) Non
+* b | Deux minutes dans les deux cas.
+? Dans quel ordre montres-tu les cartons ?
+a) Rouge, puis bleu
+b) Bleu, puis rouge
+c) Le bleu seul
+* a | Règle 16.8.

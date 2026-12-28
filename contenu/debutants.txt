@@ -1,0 +1,688 @@
+## 1|Les joueurs, l'équipe et l'engagement|Mémento, fiche 1 ; Livret, règles 4 et 10
+> Vérifier que les deux équipes peuvent jouer, puis lancer le match correctement.
+### Les joueurs et l'équipe
+- Tous les participants doivent être licenciés à la FFHandball.
+- Il faut au moins 5 joueurs par équipe sur l'aire de jeu pour commencer le match.
+- Pendant le match, une équipe a 7 joueurs au maximum sur l'aire de jeu : 6 joueurs de champ et un gardien, ou 7 joueurs de champ si elle joue sans gardien.
+- Sur le banc se trouvent les remplaçants et les officiels. L'officiel responsable d'une équipe de jeunes est majeur.
+- Tout objet dangereux est interdit : montre, collier, bague ou boucle d'oreille non recouverte, lunettes à monture rigide, masque.
+@ equip|10|Les objets interdits. Tu fais ce contrôle avant le coup d'envoi.
+### L'engagement
+- Il a lieu au début de chaque période et après chaque but. Il se fait toujours au coup de sifflet.
+- Le lanceur est dans la zone d'engagement, le cercle de 4 m au centre du terrain. Il a 3 secondes pour jouer après ton coup de sifflet.
+- Les adversaires restent en dehors de la zone d'engagement.
+- Au début de chaque période, chaque équipe est dans son camp. Après un but, les adversaires peuvent être dans les deux moitiés du terrain.
+- Les coéquipiers du lanceur peuvent franchir la ligne médiane dès le coup de sifflet.
+- On peut marquer directement sur un engagement.
+~ Le Mémento de 2019 décrit seulement l'engagement sur la ligne médiane, avec 1,50 m de tolérance et les adversaires à 3 m. Cette méthode reste valable quand la compétition n'utilise pas la zone d'engagement.
+@ engagement|11|L'engagement depuis la zone d'engagement.
+= Une équipe se présente avec 4 joueurs au coup d'envoi. || Le match ne peut pas commencer : il en faut au moins 5.
+= Une joueuse porte une petite boucle d'oreille. || Elle l'enlève, ou elle la recouvre entièrement d'un pansement adhésif. Sinon elle ne joue pas.
+= Après un but, un adversaire se tient dans la zone d'engagement. || Il doit en sortir avant ton coup de sifflet.
+? Combien de joueurs faut-il au minimum sur le terrain pour commencer ?
+a) 4
+b) 5
+c) 7
+* b | Une équipe peut commencer à 5. Le match peut ensuite continuer même si elle descend en dessous de 5.
+? L'engagement se fait-il toujours au coup de sifflet ?
+a) Oui, toujours
+b) Non, seulement au début du match
+c) Non, seulement après un but
+* a | L'engagement et le jet de 7 m sont les deux jets qui demandent toujours un coup de sifflet.
+? Un joueur porte une montre. Que fais-tu ?
+a) Rien, si elle est petite
+b) Je lui donne 2 minutes
+c) Je lui demande de l'enlever avant de jouer
+* c | Tout objet dangereux est interdit. Le joueur ne participe pas tant que le problème n'est pas réglé.
+? Vrai ou faux : on peut marquer directement sur un engagement.
+a) Vrai
+b) Faux
+* a | Tous les jets peuvent aboutir directement à un but dans le but adverse.
+
+## 2|Les gestes pour informer|Mémento, fiche 2 ; Livret, gestes 7 à 12 et 15 à 17
+> Montrer tout de suite à tout le monde ce que tu as décidé.
+Tes gestes doivent être précis et compris de tous : joueurs, officiels, table de marque et public. Le premier geste est toujours la **direction du jeu**.
+| N° | Geste | Quand l'utiliser
+| 7 | Remise en jeu | Immédiatement, pour montrer la direction
+| 9 | Jet franc | Immédiatement, pour montrer la direction
+| 12 | But | Obligatoire
+| 15 | Arrêt du temps de jeu | Obligatoire
+| 16 | Autorisation d'entrer pour 2 personnes | Obligatoire, pendant un arrêt du temps
+| 8 | Renvoi | Si tu l'estimes nécessaire
+| 10 | Non-respect des 3 mètres | Si tu l'estimes nécessaire
+| 17 | Avertissement pour jeu passif | Si tu l'estimes nécessaire
+| 11 | Jeu passif | Obligatoire si tu siffles un jeu passif sans avoir montré le geste 17
+@ gestes_informer|10.5|Les gestes pour informer.
+= Le ballon sort en touche, dernier contact par un joueur bleu. || Geste 7, bras tendus dans le sens d'attaque des rouges.
+= Un joueur reste au sol et a besoin d'aide. || Trois coups de sifflet et geste 15, puis geste 16 : deux personnes peuvent entrer.
+= Les défenseurs sont trop près du tireur d'un jet franc. || Geste 10 pour demander les 3 mètres.
+? Quelle information donnes-tu en premier après un jet franc ?
+a) Le numéro du joueur
+b) La direction du jeu
+c) L'explication de la faute
+* b | On indique d'abord la direction. Le geste explicatif vient ensuite, s'il est utile.
+? Combien de personnes le geste 16 autorise-t-il à entrer ?
+a) Une
+b) Deux
+c) Tout le banc
+* b | Deux personnes autorisées à participer, uniquement pour aider le blessé.
+? Quel geste indique l'arrêt du temps de jeu ?
+a) Le geste 12
+b) Le geste 15
+c) Le geste 17
+* b | Pour le geste 15, les mains se rejoignent au-dessus de la tête. Il accompagne trois coups de sifflet brefs.
+? Vrai ou faux : le geste du but est facultatif.
+a) Vrai
+b) Faux
+* b | Les gestes 12, 15 et 16 sont obligatoires quand la situation se présente.
+
+## 3|Les gestes pour expliquer et sanctionner|Mémento, fiche 3 ; Livret, gestes 1 à 6, 13 et 14
+> Faire comprendre la faute commise et la sanction donnée.
+### Expliquer
+Après la direction, tu peux ajouter un geste pour expliquer ta décision.
+| N° | Geste explicatif
+| 1 | Empiètement
+| 2 | Dribble irrégulier
+| 3 | Marcher ou 3 secondes
+| 4 | Ceinturer, retenir ou pousser
+| 5 | Frapper
+| 6 | Faute d'attaquant
+@ gestes_expliquer|10|Les gestes pour expliquer.
+### Sanctionner
+| N° | Sanction | Signal
+| 13 | Avertissement | Carton jaune
+| 14 | Exclusion de 2 minutes | Bras levé, deux doigts séparés
+| 13 | Disqualification | Carton rouge
+| 13 | Décision d'établir un rapport écrit | Carton bleu, montré après le rouge
+@ gestes_sanctionner|10|Les gestes pour sanctionner.
+~ Le livret récent ajoute un carton blanc : il signale le protocole commotion cérébrale. Ce n'est pas une sanction.
+= Un défenseur ceinture un attaquant. || Direction du jet franc, puis geste 4.
+= Un attaquant fait 5 pas avec le ballon. || Direction du jet franc pour l'autre équipe, puis geste 3.
+= Une défenseuse déjà avertie recommence à pousser. || Direction, arrêt du temps, puis geste 14.
+? Quel est le bon ordre des gestes ?
+a) Explication, puis direction
+b) Direction, puis explication
+c) Sanction, puis direction
+* b | La direction vient toujours en premier, l'explication ensuite si elle est utile.
+? Le geste 3 sert pour deux fautes. Lesquelles ?
+a) Marcher et garder le ballon plus de 3 secondes
+b) Pousser et frapper
+c) Empiètement et dribble irrégulier
+* a | Le même geste sert à expliquer ces deux fautes.
+? Que signifie le carton bleu ?
+a) Un avertissement
+b) Une exclusion
+c) Un rapport écrit sera rédigé
+* c | Il se montre après le carton rouge et annonce un rapport écrit.
+? Quel numéro porte le geste de la faute d'attaquant ?
+a) 3
+b) 4
+c) 6
+* c | Les bras sont levés et les mains se rejoignent au-dessus de la tête, poing fermé.
+
+## 4|Le jet franc|Mémento, fiche 4 ; Livret, règles 13 et 15
+> Siffler un jet franc, le faire jouer au bon endroit et avec les bonnes distances.
+- Tu indiques d'abord le sens du jeu, puis tu montres éventuellement le geste de la faute.
+- Il se joue en principe à l'endroit de la faute, sans coup de sifflet.
+- Il ne se joue jamais entre 6 et 9 mètres. Si la faute a lieu dans cette zone, il se joue juste derrière la ligne de jet franc.
+- Le lanceur garde une partie d'un même pied au sol jusqu'au départ du ballon.
+- Les adversaires sont à 3 mètres du lanceur. S'il se joue sur la ligne des 9 m, ils peuvent se placer juste devant leur surface de but.
+- Les coéquipiers du lanceur restent derrière les 9 mètres jusqu'à ce que le ballon quitte sa main.
+### Si les positions sont mauvaises
+- Tu corriges, puis tu siffles la reprise. Le lanceur a alors 3 secondes pour jouer.
+- **Après** ton coup de sifflet, si un attaquant entre dans les 9 m avant le départ du ballon, ou si le lanceur dépasse 3 secondes : jet franc pour l'adversaire.
+@ jf_schema|11|Le déroulement d'un jet franc : position, correction, exécution.
+= Faute à 7 mètres du but, sans occasion manifeste de but. || Jet franc sur la ligne des 9 m, au point le plus proche.
+= Avant le jet franc, un pivot attaquant est dans les 9 m. || Tu le fais sortir, puis tu siffles la reprise.
+= Tu as sifflé la reprise et le pivot rentre avant le tir. || Jet franc pour la défense.
+? À quelle distance du lanceur les adversaires doivent-ils se trouver ?
+a) 1 m
+b) 3 m
+c) 6 m
+* b | Trois mètres. Près de la ligne des 9 m, ils peuvent se placer juste devant leur surface de but.
+? Une faute est commise à 8 mètres du but. Où se joue le jet franc ?
+a) Exactement à 8 m
+b) Sur la ligne de touche
+c) Juste derrière la ligne des 9 m
+* c | Un jet franc ne se joue jamais à l'intérieur de la ligne de jet franc adverse.
+? Quand le jet franc est-il exécuté ?
+a) Quand le ballon quitte la main du lanceur
+b) Quand tu siffles
+c) Quand un coéquipier attrape le ballon
+* a | Jusqu'à ce moment, toutes les positions imposées doivent être respectées.
+? Vrai ou faux : un jet franc se joue toujours au coup de sifflet.
+a) Vrai
+b) Faux
+* b | En principe, il se joue sans. Tu siffles après une correction, un retard, un avertissement ou un arrêt du temps.
+
+## 5|Le renvoi et la remise en jeu|Mémento, fiche 5 ; Livret, règles 11 et 12
+> Choisir la bonne reprise quand le ballon sort du terrain.
+### Le renvoi
+- Il est exécuté uniquement par le gardien, depuis sa surface de but, pieds au sol ou en suspension.
+- Il est accordé notamment quand un attaquant ou le gardien touche le ballon en dernier avant qu'il sorte derrière la ligne de but.
+- Il est exécuté quand le ballon a franchi la ligne de surface de but.
+- On peut marquer directement dans le but adverse. Le gardien ne peut pas marquer contre son camp sur un renvoi.
+### La remise en jeu
+Le lanceur a un pied sur la ligne de touche ; l'autre pied est où il veut. Elle se joue sans coup de sifflet, avec les adversaires à 3 m.
+| Cas | Situation | Où la jouer
+| 1 | Le ballon a totalement franchi la ligne de touche | Là où il est sorti
+| 2 | Un défenseur, sauf le gardien, l'a touché avant qu'il sorte derrière la ligne de but | Au coin
+| 3 | Le ballon a touché le plafond ou un équipement suspendu | Au point le plus proche, sur la touche la plus proche
+@ remise|9.5|Les trois cas de remise en jeu.
+! Dans le cas 2, un défenseur peut rester juste devant sa surface de but, même s'il est à moins de 3 m du lanceur.
+= Tir repoussé par le gardien, le ballon sort derrière la ligne de but. || Renvoi.
+= Tir dévié par un défenseur de champ, le ballon sort derrière la ligne de but. || Remise en jeu au coin pour l'attaque.
+= Une passe touche le panneau de basket relevé au-dessus du terrain. || Remise en jeu pour l'équipe qui n'a pas touché le ballon en dernier.
+? Le gardien dévie un tir derrière sa ligne de but. Que siffles-tu ?
+a) Remise en jeu au coin
+b) Renvoi
+c) Jet franc
+* b | Si le gardien touche le ballon en dernier, c'est un renvoi. Il n'y a pas de « corner » dans ce cas.
+? Où le lanceur d'une remise en jeu place-t-il son pied ?
+a) Un pied sur la ligne de touche
+b) Les deux pieds derrière la ligne
+c) Où il veut
+* a | Au moins un pied reste sur la ligne jusqu'au départ du ballon. L'autre est libre.
+? Quand le renvoi est-il exécuté ?
+a) Quand le gardien attrape le ballon
+b) Quand tu siffles
+c) Quand le ballon a franchi la ligne de surface de but
+* c | Avant cela, les adversaires n'ont pas le droit de toucher le ballon.
+? Vrai ou faux : une remise en jeu peut donner directement un but.
+a) Vrai
+b) Faux
+* a | Comme les autres jets, elle peut aboutir directement à un but.
+
+## 6|Le jet de 7 mètres|Mémento, fiche 6 ; Livret, règle 14
+> Reconnaître une occasion manifeste de but et diriger le tir.
+### Quand le siffler
+Il y a jet de 7 m quand un défenseur ou un officiel fait échouer **irrégulièrement** une occasion manifeste de but (OMB), n'importe où sur le terrain.
+Il y a OMB si un joueur peut tirer sans qu'un adversaire puisse l'en empêcher régulièrement :
+- il maîtrise le ballon et son équilibre au niveau de la surface de but ;
+- il court seul vers le but ;
+- il n'a pas encore le ballon, mais il est prêt à le recevoir ;
+- le gardien a quitté sa surface de but et le but est vide.
+@ omb_debutant|11|Les quatre situations d'occasion manifeste de but.
+### Comment il se joue
+- Il se joue au coup de sifflet, dans les 3 secondes. C'est un tir direct, avec un pied au sol.
+- Le tireur est derrière la ligne des 7 m. Il ne la touche pas avant que le ballon parte.
+- Tous les autres joueurs de champ sont derrière les 9 m. Les défenseurs sont aussi à 3 m de la ligne des 7 m.
+- Le gardien ne dépasse pas la ligne des 4 m.
+@ 7m_positions|9.5|Les zones interdites pendant un jet de 7 mètres.
+= Une joueuse seule face au gardien est poussée dans le dos et perd le ballon. || Jet de 7 m, avec une sanction pour la fautive.
+= Le gardien dépasse les 4 m avant le tir et l'arrête. || Le jet est à rejouer.
+= Le gardien dépasse les 4 m, mais le tir entre. || But accordé.
+= Le tireur fait un dribble après le coup de sifflet. || Jet franc pour la défense.
+? Que veut dire OMB ?
+a) Opposition majeure de ballon
+b) Occasion manifeste de but
+c) Obligation de marquer un but
+* b | C'est une occasion de tirer qu'aucun adversaire ne peut empêcher régulièrement.
+? Un défenseur entre dans les 9 m avant le tir et le tir est manqué. Que fais-tu ?
+a) Je fais rejouer
+b) Je siffle un jet franc
+c) Je laisse jouer
+* a | Si l'infraction vient de la défense et qu'il n'y a pas but, on rejoue. S'il y a but, il compte.
+? Combien de temps le tireur a-t-il après ton coup de sifflet ?
+a) 3 secondes
+b) 5 secondes
+c) 10 secondes
+* a | Au-delà, c'est un jet franc pour l'adversaire.
+? Vrai ou faux : le jet de 7 m n'est possible que si la faute a lieu près de la surface de but.
+a) Vrai
+b) Faux
+* b | Il est possible quel que soit l'endroit de la faute, du moment qu'une OMB est déjouée.
+
+## 7|Le but|Mémento, fiche 7 ; Livret, règle 9
+> Valider ou refuser un but avec certitude.
+- Il y a but quand le ballon **tout entier** a franchi **toute** la largeur de la ligne de but.
+- Tu lèves le bras et tu donnes deux coups de sifflet brefs.
+- Un but peut être marqué directement sur une remise en jeu, un renvoi, un engagement, un jet franc ou un jet de 7 m.
+- Il n'y a pas but si un attaquant commet une faute avant ou pendant le tir.
+- Il n'y a pas but si tu as sifflé, ou si le signal de fin a retenti, avant que le ballon ait franchi la ligne.
+- Après le but, les joueurs de l'équipe qui a marqué peuvent rester dans le camp adverse, en dehors de la zone d'engagement.
+@ but_direct|10|Les jets qui peuvent aboutir directement à un but.
+@ but_pasbut|10|À gauche : le ballon doit être entièrement passé. À droite : après le signal de fin, il est trop tard.
+= Le ballon s'arrête sur la ligne de but. || Pas de but. Le ballon est immobile dans la surface de but : renvoi.
+= Un défenseur retient le tireur, mais le ballon entre. || But accordé. Tu sanctionnes ensuite le défenseur si la faute le mérite.
+= Tu siffles une faute juste avant que le ballon passe la ligne. || Pas de but : ton coup de sifflet a arrêté le jeu.
+? Le ballon est à moitié derrière la ligne de but. Quelle est ta décision ?
+a) But
+b) Pas but
+c) Jet de 7 m
+* b | Le ballon entier doit avoir franchi toute la largeur de la ligne.
+? Combien de coups de sifflet pour un but ?
+a) Un long
+b) Deux brefs
+c) Trois brefs
+* b | Deux coups brefs et le bras levé. Trois coups brefs signifient « arrêt du temps ».
+? Un attaquant marche dans la surface de but avec le ballon, puis marque. Que décides-tu ?
+a) But
+b) Renvoi pour la défense
+c) Jet franc
+* b | L'attaquant a commis une irrégularité avant le but, qui n'est pas valable.
+? Vrai ou faux : tu peux annuler un but après avoir sifflé l'engagement.
+a) Vrai
+b) Faux
+* b | Après le coup de sifflet de l'engagement, un but accordé ne peut plus être annulé.
+
+## 8|L'empiètement|Mémento, fiche 8 ; Livret, règle 6
+> Protéger la surface de but et trouver la bonne reprise.
+- Seul le gardien a le droit d'être dans la surface de but. **La ligne fait partie de la surface.**
+- Il y a empiètement dès qu'un joueur de champ touche la ligne ou le sol de la surface, avec n'importe quelle partie du corps.
+| Qui empiète ? | Situation | Décision
+| Attaquant | Avec le ballon, ou sans ballon mais il en tire un avantage | Renvoi
+| Défenseur | Il en tire un avantage, sans OMB | Jet franc
+| Défenseur | Il fait échouer une OMB | Jet de 7 m
+| Tout joueur | Sans ballon et sans avantage | Pas de sanction
+- Un joueur peut sauter au-dessus de la surface et jouer le ballon tant qu'il n'a pas touché le sol.
+@ empietement|9|Les gestes pour l'empiètement.
+= Une attaquante a le pied sur la ligne des 6 m quand elle tire. || Renvoi, même si le ballon entre.
+= Un ailier saute au-dessus de la surface, tire, puis retombe dedans. || Pas de faute : il a lâché le ballon avant de toucher le sol. Il ressort sans gêner.
+= Un défenseur se place dans sa surface pour bloquer un tir. || Jet de 7 m si le tir était une OMB, sinon jet franc.
+? La ligne des 6 mètres fait-elle partie de la surface de but ?
+a) Oui
+b) Non
+c) Seulement pour les attaquants
+* a | Marcher sur la ligne, c'est déjà empiéter.
+? Un attaquant empiète avec le ballon. Quelle reprise ?
+a) Jet franc
+b) Remise en jeu
+c) Renvoi
+* c | L'empiètement de l'attaquant donne un renvoi au gardien.
+? Un défenseur traverse un coin de sa surface sans gêner personne. Que fais-tu ?
+a) Jet de 7 m
+b) Je laisse jouer
+c) Exclusion
+* b | Sans avantage, l'entrée dans la surface n'est pas sanctionnée.
+? Vrai ou faux : un joueur de champ peut jouer un ballon qui vole au-dessus de la surface de but.
+a) Vrai
+b) Faux
+* a | À condition de ne pas toucher la surface. Un ballon qui roule ou repose dans la surface appartient au gardien.
+
+## 9|Les dribbles irréguliers|Mémento, fiche 9 ; Livret, règles 7.4 et 7.7
+> Repérer les reprises de dribble et les dribbles en l'air.
+- **Le double dribble** : le joueur a dribblé, il a repris le ballon en main, puis il repart en dribble.
+- **Le dribble en l'air** : le joueur maîtrise le ballon, puis le touche plusieurs fois de suite sans qu'il ait touché le sol, un autre joueur ou le but.
+- La reprise est un **jet franc** pour l'adversaire, à l'endroit de la faute.
+- Une simple faute de réception n'est pas un dribble irrégulier : le joueur n'avait pas encore maîtrisé le ballon.
+@ dribble|9|Les gestes : direction du jet franc, puis dribble irrégulier.
+! Après ton coup de sifflet, le joueur en possession du ballon doit le poser ou le laisser tomber immédiatement. Sinon, c'est une exclusion de 2 minutes.
+= Un joueur dribble, s'arrête ballon en main, puis dribble encore. || Jet franc pour l'adversaire et geste 2.
+= Une joueuse jongle avec une passe mal reçue avant de l'attraper. || Pas de faute : elle cherche encore à maîtriser le ballon.
+= Un joueur dribble, tire sur le poteau, récupère le ballon et dribble. || Pas de faute : le ballon a touché le but entre-temps.
+? Quand y a-t-il double dribble ?
+a) Quand le joueur change de main
+b) Quand il repart en dribble après avoir repris le ballon en main
+c) Quand il dribble plus de 5 fois
+* b | Le nombre de rebonds est libre. C'est la reprise du dribble qui est interdite.
+? Quelle reprise siffles-tu ?
+a) Renvoi
+b) Jet franc
+c) Jet de 7 m
+* b | Jet franc pour l'adversaire, à l'endroit de la faute.
+? Après ton coup de sifflet, le fautif garde le ballon en main et s'éloigne. Que risque-t-il ?
+a) Rien
+b) Un carton jaune
+c) 2 minutes d'exclusion
+* c | Ne pas rendre immédiatement le ballon jouable entraîne une exclusion directe.
+? Vrai ou faux : un ballon touché deux fois pendant une mauvaise réception est toujours une faute.
+a) Vrai
+b) Faux
+* b | Tant que le joueur n'a pas maîtrisé le ballon, il n'est pas sanctionné.
+
+## 10|Le marcher|Mémento, fiche 10 ; Livret, règles 7.2 et 7.3
+> Compter les pas et les secondes.
+- Un joueur peut faire **3 pas au maximum** avec le ballon en main.
+- Il peut aussi le garder **3 secondes au maximum**, même au sol.
+- S'il reçoit le ballon en l'air, la pose d'un pied, ou des deux pieds en même temps, ne compte pas : c'est l'appui « zéro ».
+- Après un dribble, quand il reprend le ballon, il a de nouveau 3 pas et 3 secondes.
+- Au-delà : jet franc pour l'adversaire à l'endroit de la faute.
+@ marcher|8.5|Le comptage des pas selon la prise de balle. L'appui 0 ne compte pas.
+! Le joueur sanctionné doit poser immédiatement le ballon. Sinon, 2 minutes.
+= Réception les deux pieds au sol, puis 3 pas et tir. || Régulier.
+= Réception en suspension, pose des deux pieds, puis 3 pas et passe. || Régulier : la pose des pieds ne compte pas.
+= Une joueuse arrêtée garde le ballon en main 4 secondes. || Jet franc et geste 3.
+? Combien de pas au maximum avec le ballon en main ?
+a) 2
+b) 3
+c) 4
+* b | Au quatrième pas, il y a marcher.
+? Un joueur attrape le ballon en l'air et retombe sur un pied. Combien de pas a-t-il faits ?
+a) Zéro
+b) Un
+c) Deux
+* a | La première pose de pied après une réception en suspension ne compte pas.
+? Combien de temps peut-on garder le ballon sans jouer ?
+a) 1 seconde
+b) 3 secondes
+c) 5 secondes
+* b | Au-delà de 3 secondes, la faute est sifflée avec le même geste que le marcher.
+? Un joueur glisse avec le ballon, tombe et se relève. Y a-t-il faute ?
+a) Oui
+b) Non
+* b | Il peut se relever et continuer à jouer.
+
+## 11|Le passage en force|Mémento, fiche 11 ; Livret, règle 8.2
+> Reconnaître une faute de l'attaquant.
+Il y a passage en force quand un attaquant veut prendre de façon irrégulière un espace **déjà occupé par un défenseur**. L'attaquant peut avoir le ballon ou non, le faire exprès ou non.
+- Percussion avec l'épaule, le côté ou le dos
+- Percussion avec la tête
+- Contact avec le genou en avant
+- Raffut : écarter le défenseur avec la main
+- Passage de bras mal effectué
+Pour décider, pose-toi deux questions : qui a occupé l'espace en premier ? Le défenseur était-il bien placé, face à l'attaquant, sans avancer vers lui ?
+La reprise est un jet franc pour la défense. Ton coup de sifflet est plus long, car il change le sens du jeu.
+@ force|6|Le défenseur est en place : l'attaquant le percute.
+= Le défenseur est immobile, bras fléchis. L'attaquant le percute de l'épaule. || Faute d'attaquant.
+= Le défenseur se jette sur le côté au dernier moment et provoque le choc. || Faute du défenseur : il n'était pas en place.
+= Un pivot sans ballon pousse un défenseur pour ouvrir un passage. || Faute d'attaquant, même sans ballon.
+? Qui commet un passage en force ?
+a) Un défenseur
+b) Un attaquant
+c) Le gardien
+* b | C'est une faute d'attaquant, avec ou sans ballon.
+? Quel est ton premier geste ?
+a) La direction du jet franc
+b) Le geste 6
+c) Le carton jaune
+* a | La direction d'abord, puis le geste 6 pour expliquer.
+? Un joueur écarte un défenseur avec la main. Comment cela s'appelle-t-il ?
+a) Un blocage
+b) Un raffut
+c) Une feinte
+* b | Le raffut est une faute d'attaquant.
+? Vrai ou faux : si l'attaquant ne l'a pas fait exprès, il n'y a pas faute.
+a) Vrai
+b) Faux
+* b | Le passage en force peut être involontaire.
+
+## 12|Le joueur peut…|Mémento, fiche 12 ; Livret, règles 7 et 8.1
+> Connaître ce qui est permis pour ne pas siffler à tort.
+- Jouer le ballon avec les mains ouvertes ou fermées, les bras, la tête, le torse, les cuisses et les genoux
+- Garder le ballon 3 secondes au maximum, même au sol
+- L'attraper à une ou deux mains, le passer d'une main à l'autre
+- Le jouer assis, à genoux ou couché
+- Dribbler, ou faire rouler le ballon au sol puis le reprendre
+- Enlever le ballon à l'adversaire avec la main ouverte
+- Barrer le chemin de l'adversaire **avec le torse**, sans aller le percuter
+@ peut|8.5|Ce que le joueur a le droit de faire.
+! Le ballon ne doit pas toucher la jambe sous le genou ni le pied, sauf s'il a été lancé par un adversaire.
+= Une joueuse au sol fait une passe. || Permis.
+= Le ballon lancé par un adversaire rebondit sur le tibia d'un défenseur immobile. || Le jeu continue.
+= Un joueur bloque une passe de son coéquipier avec le pied. || Faute : jet franc pour l'adversaire.
+? Avec quelle partie du corps est-il interdit de jouer le ballon ?
+a) Le genou
+b) La tête
+c) Le pied
+* c | Tout ce qui est en dessous du genou est interdit.
+? Un joueur peut-il jouer le ballon en étant couché ?
+a) Oui
+b) Non
+c) Seulement le gardien
+* a | Il peut aussi jouer assis ou à genoux.
+? Comment un défenseur peut-il barrer le chemin ?
+a) Avec les bras tendus
+b) Avec le torse
+c) Avec la jambe
+* b | Bras, mains et jambes sont interdits pour barrer le chemin.
+? Vrai ou faux : on peut prendre le ballon à l'adversaire avec la main ouverte.
+a) Vrai
+b) Faux
+* a | En revanche, arracher ou frapper le ballon qu'il tient dans ses mains est interdit.
+
+## 13|Le joueur ne peut pas…|Mémento, fiche 13 ; Livret, règles 7 et 8
+> Repérer les gestes interdits et ceux qui sont dangereux.
+### Avec le ballon
+- Se faire une passe à soi-même
+- Jouer passivement
+- Refaire un deuxième dribble ou faire plus de 3 pas
+### Avec l'adversaire
+- Arracher ou frapper le ballon qu'il tient dans ses mains
+- Se jeter contre lui en courant ou en sautant
+- Lui barrer le chemin avec les bras, les mains ou les jambes, le repousser ou utiliser les coudes
+- Accrocher son bras de côté ou par derrière
+- Le ceinturer ou le retenir par le maillot
+- Lancer violemment et volontairement le ballon contre lui
+@ peutpas1|8|Les gestes interdits (1).
+@ peutpas2|8|Les gestes interdits (2).
+! Toute action qui met en danger l'intégrité physique de l'adversaire entraîne une disqualification.
+= Un défenseur frappe le ballon tenu à deux mains par l'attaquante. || Jet franc.
+= Un défenseur tire le bras du tireur par derrière. || Jet franc ou 7 m, plus une sanction. L'action est dangereuse : 2 minutes au minimum, rouge si le tireur est mis en danger.
+= Un joueur retient l'adversaire par le maillot. || Jet franc, plus une sanction progressive si l'action vise le corps de l'adversaire.
+? Un défenseur peut-il frapper le ballon tenu dans les mains de l'adversaire ?
+a) Oui
+b) Non
+c) Seulement par devant
+* b | Il peut l'enlever avec la main ouverte, mais ni l'arracher ni le frapper.
+? Quel geste est le plus dangereux ?
+a) Barrer avec le torse
+b) Accrocher le bras du tireur par derrière
+c) Demander le ballon
+* b | Le tireur ne voit pas venir la faute et ne peut pas se protéger.
+? Une action met en danger la santé d'un joueur. Quelle est la sanction ?
+a) Avertissement
+b) Jet franc seulement
+c) Disqualification
+* c | Protéger les joueurs est ta première mission.
+? Vrai ou faux : retenir le maillot est autorisé si l'adversaire peut encore jouer.
+a) Vrai
+b) Faux
+* b | C'est interdit même s'il peut continuer à jouer.
+
+## 14|Les coups de sifflet|Mémento, fiche 14
+> Te faire comprendre avec ton sifflet.
+Tes coups de sifflet accompagnent tes gestes. Ils doivent être nets, sans timidité et adaptés à la faute.
+| Situation | Coup de sifflet
+| Engagement ou reprise du jeu | Un coup bref
+| But | Deux coups brefs
+| Arrêt du temps | Trois coups brefs
+| Faute d'un défenseur | Un coup bref
+| Faute d'attaquant | Un coup plus long : le sens du jeu change
+| Faute avec sanction | Un coup plus long et plus fort
+@ sifflet|10|La modulation du coup de sifflet.
+! Ne garde pas le sifflet dans la bouche. Tiens-le en main, le long de la cuisse : tu auras le temps de voir avant de siffler.
+= Un ailier est poussé, simple jet franc. || Un coup bref, puis la direction.
+= Passage en force. || Un coup plus long, puis la direction inverse et le geste 6.
+= Défenseur qui frappe au visage. || Un coup long et fort, puis trois coups brefs pour l'arrêt du temps.
+? Combien de coups de sifflet pour arrêter le temps ?
+a) 1
+b) 2
+c) 3
+* c | Trois coups brefs, avec le geste 15.
+? Pourquoi siffler plus longtemps une faute d'attaquant ?
+a) Parce qu'elle change le sens du jeu
+b) Parce qu'elle est toujours plus grave
+c) Pour gagner du temps
+* a | Tout le monde doit comprendre que le ballon change d'équipe.
+? Où tiens-tu ton sifflet entre deux décisions ?
+a) Dans la bouche
+b) Dans la main
+c) Dans la poche
+* b | Cela t'évite de siffler trop vite.
+? Complète : plus la faute est grave, plus le coup de sifflet est…
+a) Long et fort
+b) Court et léger
+c) Discret
+* a | Il doit être plus long et plus fort.
+
+## 15|Ne pas laisser faire|Mémento, fiche 15 ; Livret, règles 8.2 et 8.3
+> Savoir quand un simple jet ne suffit pas.
+**Une faute ne doit jamais profiter à celui qui la commet.**
+- Pour une faute de jeu (marcher, empiètement, dribble irrégulier), la sanction sportive suffit : jet franc, jet de 7 m ou renvoi.
+- Pour une irrégularité dirigée contre le corps de l'adversaire (ceinturage, poussette, tirage du bras), il faut en plus **sanctionner le fautif**.
+| Type de faute | Reprise | Sanction du joueur
+| Faute de jeu | Jet franc, 7 m ou renvoi | En général, aucune
+| Irrégularité contre le corps | Jet franc, ou 7 m si OMB | Au moins un avertissement
+| Irrégularité grossière et dangereuse | Jet franc, ou 7 m si OMB | Exclusion ou disqualification
+@ laisserfaire|7|Le bras tiré par derrière : cette faute demande une sanction.
+= Reprise de dribble. || Jet franc, sans sanction personnelle.
+= Un défenseur ceinture le pivot sans tenter de jouer le ballon. || Jet franc ou 7 m, et carton jaune s'il s'agit de sa première faute de ce type.
+= Un défenseur pousse un ailier en plein saut. || 7 m si OMB, et sanction forte : l'ailier ne peut pas se protéger.
+? Un joueur fait un marcher. Faut-il un carton ?
+a) Oui, jaune
+b) Non
+c) Oui, rouge
+* b | C'est une faute de jeu : le jet franc suffit.
+? Un défenseur ceinture un attaquant sans jouer le ballon. Que fais-tu ?
+a) Jet franc seulement
+b) Rien
+c) Jet franc ou 7 m, et sanction
+* c | L'action est dirigée uniquement contre le corps : elle doit être sanctionnée.
+? Qui ne doit jamais profiter d'une faute ?
+a) Celui qui la commet
+b) Celui qui la subit
+c) L'arbitre
+* a | C'est le principe de base de toutes tes décisions.
+? Vrai ou faux : un jet de 7 m peut être accompagné d'une sanction.
+a) Vrai
+b) Faux
+* a | Le jet répare l'occasion perdue. La sanction punit le comportement du fautif.
+
+## 16|L'avertissement|Mémento, fiche 16 ; Livret, règles 16.1 et 16.2
+> Utiliser le carton jaune au bon moment.
+- Tu siffles la faute, tu fais le geste, puis tu montres le carton jaune au fautif.
+- Tu vérifies que la table de marque a compris et tu notes le numéro sur ton carton.
+- Tu n'arrêtes pas le temps, sauf raison particulière : blessé, perte de temps ou intervention extérieure.
+| Limite | Nombre d'avertissements
+| Par joueur | 1
+| Par équipe | 3
+| Pour l'ensemble des officiels d'une équipe | 1
+- Quand la limite est atteinte, la sanction suivante est au minimum une exclusion de 2 minutes.
+- Un joueur déjà exclu ne reçoit plus d'avertissement.
+- L'avertissement verbal est à éviter, sauf en École de Hand, où il aide à apprendre ou à calmer le jeu.
+@ jaune|5|Le carton jaune : un bras montre le carton, l'autre désigne le fautif.
+= Première poussette du n° 8, équipe sans avertissement. || Carton jaune.
+= Le n° 8, déjà averti, recommence. || Exclusion de 2 minutes.
+= Le n° 5 n'a rien, mais son équipe a déjà 3 avertissements. || Exclusion de 2 minutes.
+? Combien d'avertissements au maximum pour un joueur ?
+a) 1
+b) 2
+c) 3
+* a | À la faute suivante du même type, il est exclu 2 minutes.
+? Combien d'avertissements au maximum pour une équipe ?
+a) 1
+b) 3
+c) 5
+* b | Trois pour les joueurs. Les officiels ont droit à un seul avertissement pour eux tous.
+? Faut-il arrêter le temps pour un carton jaune ?
+a) Toujours
+b) Jamais
+c) Seulement si une raison particulière l'exige
+* c | L'arrêt du temps est obligatoire pour une exclusion ou une disqualification, pas pour un avertissement.
+? Après un carton jaune, comment le jeu reprend-il ?
+a) Au coup de sifflet
+b) Librement, dès que le ballon est posé
+c) Toujours par un engagement
+* a | Tu fais jouer le jet qui correspond à la situation, après avoir sifflé.
+
+## 17|L'exclusion|Mémento, fiche 17 ; Livret, règles 16.3 à 16.5
+> Donner 2 minutes en suivant la bonne procédure.
+### La procédure
+1. Siffle l'arrêt du temps : il est **obligatoire**.
+2. Désigne le fautif et montre le geste des 2 minutes.
+3. Vérifie que la table a compris et note le numéro.
+4. Attends que le joueur soit sorti de l'aire de jeu.
+5. Siffle la reprise, avec le jet qui correspond.
+### Les conséquences
+- L'équipe joue avec un joueur de moins pendant 2 minutes.
+- **À la 3e exclusion du même joueur** : geste des 2 minutes, puis carton rouge. Il est disqualifié et quitte aussi le banc.
+- Une seule exclusion est possible pour l'ensemble des officiels d'une équipe.
+@ exclusion|8.5|Arrêt du temps, puis geste des 2 minutes.
+= Un remplaçant entre avant que son coéquipier soit sorti. || 2 minutes pour le joueur qui a fait le mauvais changement, et jet franc pour l'adversaire.
+= Un joueur sanctionné pour un marcher garde le ballon. || 2 minutes, sans avertissement préalable.
+= Troisième exclusion pour le n° 10. || 2 minutes, puis carton rouge.
+? Que fais-tu en premier pour une exclusion ?
+a) Je montre le carton rouge
+b) J'arrête le temps
+c) Je reprends le jeu
+* b | L'arrêt du temps est obligatoire avant le geste d'exclusion.
+? Que se passe-t-il à la 3e exclusion du même joueur ?
+a) Il est disqualifié
+b) Il sort 4 minutes
+c) Rien de particulier
+* a | Il reçoit le carton rouge et son équipe joue à un de moins pendant 2 minutes.
+? Quand siffles-tu la reprise ?
+a) Tout de suite
+b) Quand le joueur est sorti de l'aire de jeu
+c) Quand l'entraîneur le demande
+* b | Le temps d'exclusion commence à ton coup de sifflet de reprise.
+? Vrai ou faux : une exclusion est toujours précédée d'un carton jaune.
+a) Vrai
+b) Faux
+* b | Certaines fautes entraînent directement 2 minutes.
+
+## 18|La disqualification directe|Mémento, fiche 18 ; Livret, règles 8.5, 8.6 et 16.6 à 16.8
+> Réagir avec calme et fermeté à une faute très grave.
+### La procédure
+1. Siffle l'arrêt du temps : il est **obligatoire**.
+2. Montre le carton rouge au fautif.
+3. Il quitte l'aire de jeu **et** la zone de changement. Il n'a plus de contact avec son équipe jusqu'à la fin du match.
+4. Son équipe joue à un de moins pendant 2 minutes. Ensuite, un autre joueur peut entrer.
+5. Siffle la reprise avec le jet qui correspond.
+### Avec ou sans rapport
+| Disqualification | Quand | Cartons
+| Sans rapport | Irrégularité grossière qui met en danger l'intégrité physique | Rouge
+| Avec rapport | Action particulièrement brutale, dangereuse, intentionnelle ou perfide | Rouge, puis bleu
+- L'accompagnateur du JAJ peut établir un rapport sur les faits, même sans disqualification.
+@ rouge|8|Le carton rouge, puis le carton bleu si un rapport sera écrit.
+= Un défenseur frappe violemment le visage d'un tireur en suspension. || Rouge. Ajoute le bleu si l'action est particulièrement brutale.
+= Un joueur menace l'arbitre. || Rouge et bleu, avec un rapport écrit.
+= Un joueur prend sa revanche après avoir subi une faute. || Rouge.
+? Où va un joueur disqualifié ?
+a) Sur le banc
+b) Hors de l'aire de jeu et de la zone de changement
+c) À la table de marque
+* b | Il ne peut plus avoir de contact avec son équipe.
+? Combien de temps l'équipe joue-t-elle à un de moins ?
+a) 2 minutes
+b) 5 minutes
+c) Jusqu'à la fin
+* a | Après 2 minutes, un autre joueur peut compléter l'équipe.
+? Que montre-t-on pour une disqualification avec rapport ?
+a) Jaune puis rouge
+b) Rouge puis bleu
+c) Bleu puis jaune
+* b | Le bleu est montré à titre d'information, après le rouge.
+? Vrai ou faux : il faut arrêter le temps pour une disqualification.
+a) Vrai
+b) Faux
+* a | C'est obligatoire, comme pour l'exclusion.
+
+## 19|Le placement de l'arbitre|Mémento, fiche 19
+> Être au bon endroit pour bien voir.
+### En solo
+- Occupe l'espace devant les attaquants et les défenseurs. Évite d'avoir des joueurs derrière toi.
+- Déplace-toi en fonction du ballon, sans jamais courir à reculons.
+- N'hésite pas à te rapprocher de l'endroit de la faute.
+@ solo|4.5|En solo : évite le centre du terrain.
+### En binôme
+- **L'arbitre de but** se tient près de la ligne de but. Il surveille la surface de but et le jeu aux 6 mètres.
+- **L'arbitre de champ** se tient derrière l'attaque. Il surveille le jeu à distance et les tirs de loin.
+- Profitez d'une sanction, d'un 7 m ou d'un temps mort pour permuter.
+- Quand le ballon change de camp, l'arbitre de champ devient arbitre de but, et inversement.
+@ zones|9|Les zones de surveillance de chaque arbitre.
+@ deplacement|12|Les déplacements quand le jeu change de sens.
+= Contre-attaque alors que tu arbitres seul. || Tu cours près de la ligne de touche pour garder toute l'action devant toi.
+= Une faute a lieu loin de toi. || Tu siffles, tu montres la direction, puis tu te rapproches.
+= Tu es arbitre de but et le ballon part de l'autre côté. || Tu remontes et tu deviens arbitre de champ.
+? Quelle façon de courir faut-il éviter ?
+a) Courir vers l'avant
+b) Courir à reculons
+c) Courir de côté
+* b | Tu risques de tomber et tu ne vois pas ce qui est derrière toi.
+? En binôme, qui surveille surtout la surface de but ?
+a) L'arbitre de but
+b) L'arbitre de champ
+c) La table
+* a | Il est le mieux placé pour voir les empiètements et le jeu du pivot.
+? Seul, où dois-tu éviter de rester ?
+a) Près de la touche
+b) Au centre du terrain, sans bouger
+c) Près de l'action
+* b | Au centre, tu gênes le jeu et tu as des joueurs dans le dos.
+? Quel est un bon moment pour permuter avec ton binôme ?
+a) Une sanction, un jet de 7 m ou un temps mort
+b) Une contre-attaque
+c) Une action de tir
+* a | Le jeu est arrêté, donc personne n'est surpris.
