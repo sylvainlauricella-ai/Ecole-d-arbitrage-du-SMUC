@@ -35,4 +35,11 @@ for (const niveau of ['debutants', 'standard', 'expert']) {
   });
   console.log(`${niveau} : ${sujets.length} sujets, ${sujets.reduce((t, s) => t + s.questions.length, 0)} questions`);
 }
+// Accès formateur : vide tant qu'il n'est pas configuré, sinon une empreinte complète.
+try {
+  const a = JSON.parse(readFileSync(new URL('acces-cours.json', racine), 'utf8'));
+  const vide = !a.sel && !a.empreinte;
+  const complet = /^[0-9a-f]{32}$/.test(a.sel) && /^[0-9a-f]{64}$/.test(a.empreinte) && a.iterations >= 600000;
+  if (!vide && !complet) signaler('acces-cours.json : contenu incomplet, recopier tout le texte donné par l\'application');
+} catch (e) { signaler(`acces-cours.json illisible, ${e.message}`); }
 process.exit(erreurs ? 1 : 0);

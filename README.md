@@ -11,6 +11,14 @@ Application d'entraînement des arbitres de handball du SMUC. On choisit un nive
 
 L'arbitre entre un prénom, sans mot de passe. Le prénom et la progression restent dans le navigateur de l'appareil : rien n'est envoyé en ligne, et la progression ne suit pas d'un appareil à l'autre. Effacer les données du navigateur efface la progression.
 
+## Accès formateur et mode cours
+
+« Accès formateur », sur l'écran de connexion, ouvre un mode cours protégé par un mot de passe : chaque leçon devient une suite de diapositives, avec les images en grand, les situations et les questions dont la réponse se dévoile au clic.
+
+- Commandes : flèches, Espace ou télécommande pour avancer et reculer, F pour le plein écran, B pour un écran noir.
+- Créer ou changer le mot de passe : l'application calcule une empreinte à coller dans `acces-cours.json`. Le mot de passe lui-même n'est jamais enregistré ni envoyé.
+- Limite : le site et son code sont publics. L'accès masque le mode cours aux utilisateurs, mais une personne qui sait modifier du code peut le contourner sur son appareil. Ne rien mettre de confidentiel dans ce dépôt.
+
 ## Modifier une leçon ou une question
 
 Les textes sont dans `contenu/debutants.txt`, `contenu/standard.txt` et `contenu/expert.txt`. Chaque ligne commence par un signe :

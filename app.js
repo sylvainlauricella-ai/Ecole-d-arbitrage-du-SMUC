@@ -1,5 +1,7 @@
 import { lireContenu } from './lecteur.js';
 import * as profils from './profils.js';
+import { echapper, typo, TERRAIN, rendreRegle, melanger, ordreFixe } from './rendu.js';
+import * as cours from './cours.js';
 
 const NIVEAUX = {
   debutants: { nom: 'Débutants', texte: 'Tes premiers matchs : les fautes courantes, les reprises et les gestes.' },
@@ -14,17 +16,6 @@ const zoom = document.getElementById('zoom');
 const contenus = {};
 let quiz = null;
 
-// ---------- Texte ----------
-const echapper = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-function typo(t) {
-  return echapper(t)
-    .replace(/'/g, '’')
-    .replace(/ ([:;!?»])/g, '\u00a0$1')
-    .replace(/« /g, '«\u00a0')
-    .replace(/(\d) (m|cm|min|minutes?|secondes?|pas|mètres?|joueurs)(?![\wà-ÿ])/g, '$1\u00a0$2')
-    .replace(/(?<![\d.])(\d+)(re|e)(?![\wà-ÿ])/g, '$1<sup>$2</sup>')
-    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-}
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 
 // ---------- Progression ----------
@@ -42,15 +33,12 @@ const erreurs = (niveau) => contenus[niveau].flatMap((s) => {
   return s.questions.filter((q) => e.includes(q.texte)).map((q) => ({ q, s }));
 });
 
-// ---------- Dessin : demi-terrain aux proportions réelles (en mètres) ----------
-const TERRAIN = `<svg class="terrain" viewBox="-.2 -1.2 20.4 14" aria-hidden="true"><path d="M0 0H20V14M0 0V14M8.5 0V-1H11.5V0"/><path d="M2.5 0A6 6 0 0 0 8.5 6H11.5A6 6 0 0 0 17.5 0"/><path stroke-dasharray=".45 .45" d="M0 2.96A9 9 0 0 0 8.5 9H11.5A9 9 0 0 0 20 2.96"/><path d="M9.5 7H10.5M9.92 4H10.08"/></svg>`;
-
 // ---------- Écrans ----------
 function afficher(html, { niveau = '', titre = '', nav = true } = {}) {
   document.body.dataset.niveau = niveau;
   document.title = titre ? `${titre} | École d'arbitrage` : 'École d\'arbitrage';
   const p = profils.actif();
-  entete.innerHTML = nav && p ? `<nav class="large marge" aria-label="Navigation"><a class="marque" href="#niveaux"><img src="images/logo.png" alt="SMUC Handball"><span>Niveaux</span></a>${niveau ? `<a href="#${niveau}">Sujets</a>` : ''}<a href="#profil">${echapper(p.nom)}</a></nav>` : '';
+  entete.innerHTML = nav && p ? `<nav class="large marge" aria-label="Navigation"><a class="marque" href="#niveaux"><img src="images/logo.png" alt="SMUC Handball"><span>Niveaux</span></a>${niveau ? `<a href="#${niveau}">Sujets</a>` : ''}${cours.connecte() ? '<a href="#cours">Cours</a>' : ''}<a href="#profil">${echapper(p.nom)}</a></nav>` : '';
   page.innerHTML = html;
   window.scrollTo(0, 0);
   page.focus({ preventScroll: true });
@@ -64,6 +52,7 @@ function ecranProfil() {
     <form id="nouveau"><label for="prenom">${liste.length ? 'Ou ajouter un prénom' : 'Ton prénom'}</label><input id="prenom" name="prenom" maxlength="30" autocomplete="given-name" required><button class="plein">Commencer</button></form>
     <p class="note">${profils.persistant() ? 'Ton prénom et ta progression restent sur cet appareil. Rien n’est envoyé en ligne.' : 'Ce navigateur ne garde pas les données : ta progression sera perdue à la fermeture de la page.'}</p>
     ${profils.actif() ? `<button type="button" id="supprimer">Supprimer le profil ${echapper(profils.actif().nom)}</button>` : ''}
+    <p class="note"><a href="#cours">Accès formateur</a></p>
   </div></div></section>`, { nav: false, titre: 'Connexion' });
   page.querySelectorAll('[data-profil]').forEach((b) => b.addEventListener('click', () => { profils.choisir(b.dataset.profil); aller('#niveaux'); }));
   page.querySelector('#nouveau').addEventListener('submit', (e) => {
@@ -96,31 +85,10 @@ function ecranSujets(niveau) {
   <ol class="sujets">${sujets.map((s) => { const e = etat(niveau, s); return `<li><a href="#${niveau}-${s.n}"><i>${s.n}</i><b>${typo(s.titre)}</b><span class="etat ${e.code}">${e.texte}</span></a></li>`; }).join('')}</ol></div>`, { niveau, titre: NIVEAUX[niveau].nom });
 }
 
-function rendreRegle(lignes) {
-  let html = '';
-  for (let i = 0; i < lignes.length; i += 1) {
-    const l = lignes[i];
-    const groupe = (test, retirer) => { const g = []; while (i < lignes.length && test.test(lignes[i])) { g.push(lignes[i].replace(retirer, '')); i += 1; } i -= 1; return g; };
-    if (l.startsWith('### ')) html += `<h3>${typo(l.slice(4))}</h3>`;
-    else if (l.startsWith('- ')) html += `<ul>${groupe(/^- /, /^- /).map((x) => `<li>${typo(x)}</li>`).join('')}</ul>`;
-    else if (/^\d\. /.test(l)) html += `<ol>${groupe(/^\d\. /, /^\d\. /).map((x) => `<li>${typo(x)}</li>`).join('')}</ol>`;
-    else if (l.startsWith('|')) {
-      const [tete, ...corps] = groupe(/^\|/, /^\|/).map((x) => x.replace(/\|$/, '').split('|').map((c) => typo(c.trim())));
-      html += `<div class="defile"><table class="c${tete.length}"><thead><tr>${tete.map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${corps.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    } else if (l.startsWith('! ')) html += `<p class="encadre alerte"><strong>Attention.</strong> ${typo(l.slice(2))}</p>`;
-    else if (l.startsWith('~ ')) html += `<p class="encadre"><strong>Mise à jour.</strong> ${typo(l.slice(2))}</p>`;
-    else if (l.startsWith('@ ')) {
-      const [nom, , legende] = l.slice(2).split('|');
-      html += `<figure><button type="button" data-zoom aria-label="Agrandir l’illustration"><img src="images/${echapper(nom.trim())}.webp" alt="${typo(legende)}"></button><figcaption>${typo(legende)}${nom.trim().startsWith('d_') ? '' : '<small>Image : livrets d’arbitrage de la FFHandball</small>'}</figcaption></figure>`;
-    } else html += `<p>${typo(l)}</p>`;
-  }
-  return html;
-}
-
 function ecranLecon(niveau, s) {
   afficher(`<article class="lecon colonne marge"><h1>${s.n}. ${typo(s.titre)}</h1><p class="ref">Référence : ${typo(s.ref)}</p>
   ${s.objectif ? `<p class="objectif"><strong>Objectif.</strong> ${typo(s.objectif)}</p>` : ''}
-  <h2>La règle</h2>${rendreRegle(s.regle)}
+  ${cours.connecte() ? `<p><a class="bouton" href="#cours-${niveau}-${s.n}">Projeter cette leçon</a></p>` : ''}<h2>La règle</h2>${rendreRegle(s.regle)}
   ${s.exemples.length ? `<h2>Exemples</h2>${s.exemples.map((e) => `<div class="exemple"><p>${typo(e.situation)}</p><p>${typo(e.decision)}</p></div>`).join('')}` : ''}
   <section class="suite"><h2>À toi de décider</h2><p>${pluriel(s.questions.length, 'question')} sur cette leçon, puis la correction.</p><a class="bouton" href="#${niveau}-${s.n}-questions">M’entraîner</a></section></article>`, { niveau, titre: s.titre });
   page.querySelectorAll('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
@@ -131,10 +99,6 @@ function ecranLecon(niveau, s) {
 }
 
 // ---------- Questions ----------
-const melanger = (t) => { const r = [...t]; for (let i = r.length - 1; i > 0; i -= 1) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
-// Les nombres, « Oui / Non », « Vrai / Faux » et « Les deux » gardent leur ordre naturel.
-const ordreFixe = (q) => q.choix.some((c) => /^(À )?\d/.test(c) || /^(Oui|Non|Vrai|Faux|Les deux|Aucun|Aucune)$/.test(c));
-
 function lancer(niveau, questions, options) {
   quiz = {
     niveau, ...options, i: 0, reponses: [],
@@ -191,6 +155,8 @@ function router() {
   quiz = null;
   if (zoom.open) zoom.close();
   const [niveau, sujet, mode] = location.hash.slice(1).split('-');
+  cours.quitter();
+  if (niveau === 'cours') return cours.ouvrir({ page, entete, contenus, niveaux: NIVEAUX }, location.hash.slice(1).split('-').slice(1));
   if (!profils.actif() || niveau === 'profil') return ecranProfil();
   if (!Object.hasOwn(NIVEAUX, niveau)) return ecranNiveaux();
   const tous = contenus[niveau];
