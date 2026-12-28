@@ -1,6 +1,6 @@
 // Garde l'application, les leçons et les images sur l'appareil pour une utilisation sans réseau.
-const CACHE = 'arbitrage-v2';
-const BASE = ['./', 'index.html', 'style.css', 'app.js', 'lecteur.js', 'profils.js', 'manifest.webmanifest', 'images/logo.png', 'images/icone-192.png',
+const CACHE = 'arbitrage-v3';
+const BASE = ['./', 'index.html', 'style.css', 'app.js', 'lecteur.js', 'profils.js', 'manifest.webmanifest', 'images/logo.png', 'images/icone-arbitrage-192.png',
   'polices/barlow-400-normal.woff2', 'polices/barlow-600-normal.woff2', 'polices/barlow-condensed-700-normal.woff2'];
 const CONTENUS = ['contenu/debutants.txt', 'contenu/standard.txt', 'contenu/expert.txt'];
 
