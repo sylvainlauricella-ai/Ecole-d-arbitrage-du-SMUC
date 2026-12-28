@@ -82,7 +82,7 @@ function ecranNiveaux() {
     const total = contenus[id].length;
     const a = acquis(id);
     return `<a class="niveau marge" data-niveau="${id}" href="#${id}">${TERRAIN}<div class="large"><h2>${n.nom}</h2><p>${typo(n.texte)}</p><div class="barre"><i style="width:${(100 * a) / total}%"></i></div><p>${a} sur ${total} sujets acquis</p></div></a>`;
-  }).join('')}</div>`, { titre: 'Niveaux' });
+  }).join('')}</div><footer class="credits large marge"><p>Sources : Mémento Pré-JAJ (2019), Livret Initiation (2022) et Livret de l’arbitrage (octobre 2025) de la FFHandball. Les illustrations de ces livrets appartiennent à la FFHandball.</p><p>Application du SMUC Handball. En cas de doute, seul le livret officiel en vigueur fait foi.</p></footer>`, { titre: 'Niveaux' });
 }
 
 function ecranSujets(niveau) {
@@ -111,7 +111,7 @@ function rendreRegle(lignes) {
     else if (l.startsWith('~ ')) html += `<p class="encadre"><strong>Mise à jour.</strong> ${typo(l.slice(2))}</p>`;
     else if (l.startsWith('@ ')) {
       const [nom, , legende] = l.slice(2).split('|');
-      html += `<figure><button type="button" data-zoom aria-label="Agrandir l’illustration"><img src="images/${echapper(nom.trim())}.webp" alt="${typo(legende)}"></button><figcaption>${typo(legende)}</figcaption></figure>`;
+      html += `<figure><button type="button" data-zoom aria-label="Agrandir l’illustration"><img src="images/${echapper(nom.trim())}.webp" alt="${typo(legende)}"></button><figcaption>${typo(legende)}${nom.trim().startsWith('d_') ? '' : '<small>Image : livrets d’arbitrage de la FFHandball</small>'}</figcaption></figure>`;
     } else html += `<p>${typo(l)}</p>`;
   }
   return html;

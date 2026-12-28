@@ -42,6 +42,6 @@ Pour l'ouvrir sur un ordinateur : `python3 -m http.server`, puis http://localhos
 
 ## Sources et droits
 
-Contenus rédigés d'après le Mémento Pré-JAJ (2019), le Livret Initiation (2022) et le Livret de l'arbitrage (octobre 2025) de la FFHandball. La plupart des illustrations viennent de ces livrets : l'accord de la FFHandball est à obtenir avant une diffusion publique. Seul le livret officiel en vigueur fait foi.
+Contenus rédigés d'après le Mémento Pré-JAJ (2019), le Livret Initiation (2022) et le Livret de l'arbitrage (octobre 2025) de la FFHandball. La plupart des illustrations viennent de ces livrets et appartiennent à la FFHandball. Elles sont créditées dans l'application et ne sont couvertes par aucune licence de ce dépôt. Seul le livret officiel en vigueur fait foi.
 
 Police Barlow, licence SIL Open Font.

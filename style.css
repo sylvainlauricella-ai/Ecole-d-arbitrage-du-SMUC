@@ -99,3 +99,5 @@ dialog .defile{height:100%;margin:0;overflow:auto;display:flex}
 dialog img{margin:auto;flex:none;max-width:none;width:max(100%,900px);max-height:none}
 dialog button{position:fixed;right:max(14px,env(safe-area-inset-right));top:max(14px,env(safe-area-inset-top));z-index:1;background:#141414;color:#fff;border-color:#141414}
 @media(min-width:900px){dialog img{width:auto;max-width:100%;max-height:100dvh}}
+figcaption small{display:block;font-size:14px;color:#666;margin-top:2px}
+.credits{padding-block:26px 40px;color:var(--gris);font-size:15px}.credits p{max-width:75ch}
